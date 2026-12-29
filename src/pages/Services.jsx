@@ -36,10 +36,7 @@ const Services = () => {
                                     ...service,
                                     title: t(`data.services.${service.id}.title`),
                                     description: t(`data.services.${service.id}.desc`),
-                                    // Features are not strictly mapped in the json above, 
-                                    // I'll leave them as is or they'd need index mapping which is complex if lengths vary.
-                                    // For now I'll stick to title/desc translation which is 90% of the value.
-                                    // Actually I didn't add features to json.
+                                    features: t(`data.services.${service.id}.features`, { returnObjects: true })
                                 }} />
                             </Col>
                         ))}

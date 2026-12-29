@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-labelledby="codex1-title">
+  <title id="codex1-title">fAI — Wayfinder</title>
+  <g id="codex1-symbol" fill="#DC2626">
+    <path d="M63 202 L75 136 H40 L46 104 H81 L83 93
+      C89 58 111 39 147 39 H182 L165 71 H146
+      C131 71 124 80 121 94 L119 104 H141 L145 84
+      L193 120 L133 156 L137 136 H113 L103 191 Z"/>
+  </g>
+  <g id="codex1-name" fill="#111827">
+    <path d="M237 183 V114 H221 V92 H237 C237 66 252 53 277 53
+      H309 L297 75 H279 Q264 75 264 92 H300 L288 114 H264 V183 Z"/>
+    <path fill-rule="evenodd" d="M281 183 L326 72 H356 L401 183 H372
+      L364 162 H318 L310 183 Z M325 140 H357 L341 99 Z"/>
+    <path d="M412 72 H439 V183 H412 Z"/>
+  </g>
+</svg>

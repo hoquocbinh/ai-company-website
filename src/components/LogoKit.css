@@ -1,0 +1,145 @@
+.kit {
+    padding: 2rem 0 2.5rem;
+    border-top: 1px solid var(--border-gray);
+}
+
+.kit h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.kit p {
+    font-size: 1rem;
+}
+
+.kit-board {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1rem;
+}
+
+.kit-cell {
+    grid-column: span 2;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: 1px solid var(--border-gray);
+    border-radius: var(--radius-md);
+    background: var(--white);
+}
+
+.kit-main,
+.kit-dark {
+    grid-column: span 3;
+    height: 240px;
+}
+
+.kit-dark {
+    background: #111827;
+    border-color: #111827;
+}
+
+.kit-cell > img {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    object-fit: contain;
+}
+
+.kit-apps {
+    background: var(--border-gray);
+}
+
+.kit-apps > img {
+    flex: 1;
+    max-width: 88px;
+}
+
+.kit-sizes {
+    align-items: flex-end;
+    padding-bottom: 3.5rem;
+}
+
+.kit-sizes figure {
+    margin: 0;
+    text-align: center;
+}
+
+.kit-sizes figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--medium-gray);
+}
+
+.kit-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.kit-controls label {
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.875rem;
+}
+
+.kit-controls select,
+.kit-controls button {
+    min-height: 44px;
+    padding: 0 0.875rem;
+    font-size: 1rem;
+    color: var(--dark-gray);
+    background: var(--white);
+    border: 1px solid var(--medium-gray);
+    border-radius: var(--radius-md);
+}
+
+.kit-controls button {
+    font-weight: 600;
+}
+
+.kit-controls button:hover:not(:disabled) {
+    border-color: var(--primary-red);
+    color: var(--dark-red);
+}
+
+.kit-controls .kit-all {
+    background: var(--primary-red);
+    border-color: var(--primary-red);
+    color: var(--white);
+}
+
+.kit-controls .kit-all:hover:not(:disabled) {
+    background: var(--dark-red);
+    color: var(--white);
+}
+
+.kit-controls button:disabled {
+    opacity: 0.6;
+}
+
+.kit-controls :focus-visible {
+    outline: 3px solid var(--primary-red);
+    outline-offset: 2px;
+}
+
+.kit .kit-error {
+    margin-top: 0.75rem;
+    color: var(--dark-red);
+}
+
+@media (max-width: 768px) {
+    .kit-board {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .kit-cell {
+        grid-column: auto;
+        height: 180px;
+    }
+}

@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Container, Row, Col } from 'react-bootstrap';
 import { FaFacebookF, FaTwitter, FaLinkedinIn, FaGithub, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
 import config from '../config';
+import logo from '../assets/brand/logo-on-dark.svg';
 import './Footer.css';
 
 const Footer = () => {
@@ -12,7 +13,7 @@ const Footer = () => {
     const quickLinks = [
         { path: '/', label: t('header.home') },
         { path: '/about', label: t('header.about') },
-        { path: '/ai-projects', label: t('header.resources') },
+        { path: '/ai-products', label: t('header.products') },
         { path: '/contact', label: t('header.contact') }
     ];
 
@@ -37,8 +38,7 @@ const Footer = () => {
                     <Col lg={5} md={6} className="mb-4 mb-lg-0">
                         <div className="footer-brand">
                             <div className="brand">
-                                <span className="brand-icon">f</span>
-                                <span className="brand-text">AI</span>
+                                <img src={logo} alt="fAI" className="brand-logo" />
                             </div>
                             <p className="footer-description">
                                 {t('footer.desc')}

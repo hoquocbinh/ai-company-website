@@ -5,7 +5,7 @@
         "services": "Dịch vụ",
         "solutions": "Giải pháp",
         "portfolio": "Dự án",
-        "resources": "Dự án AI",
+        "products": "Sản phẩm AI",
         "courses": "Khóa học AI",
         "careers": "Tuyển dụng",
         "contact": "Liên hệ",
@@ -13,9 +13,9 @@
     },
     "hero": {
         "title": "Thúc đẩy doanh nghiệp của bạn với đổi mới sáng tạo AI",
-        "subtitle": "Chúng tôi xây dựng các giải pháp AI tiên tiến giúp thúc đẩy tăng trưởng, hiệu quả và lợi thế cạnh tranh cho các doanh nghiệp.",
+        "subtitle": "Chúng tôi xây dựng giải pháp AI cho doanh nghiệp: chatbot trả lời khách hàng 24/7, công cụ thẩm định hồ sơ bảo hiểm và phát hiện giấy tờ giả mạo, cùng trợ lý AI cho bán lẻ, tài chính, giáo dục và khách sạn. Chúng tôi đồng hành cùng đội ngũ của bạn từ ý tưởng ban đầu đến khi sử dụng hằng ngày.",
         "cta": "Bắt đầu hành trình AI",
-        "ctaSecondary": "Khám phá dự án"
+        "ctaSecondary": "Xem sản phẩm AI"
     },
     "home": {
         "stats": {
@@ -44,8 +44,8 @@
         },
         "services": {
             "title": "Dịch vụ <1>AI của chúng tôi</1>",
-            "subtitle": "Các giải pháp AI toàn diện phù hợp với nhu cầu doanh nghiệp của bạn",
-            "btn": "Xem tất cả dịch vụ"
+            "subtitle": "Chúng tôi xây dựng AI cho chính những việc đội ngũ của bạn đang làm mỗi ngày, như trả lời khách hàng, kiểm tra giấy tờ, đọc số liệu, rồi kết nối với hệ thống bạn đang dùng.",
+            "btn": "Xem các sản phẩm AI"
         },
         "whyChoose": {
             "title": "Tại sao chọn <1>fAI</1>",
@@ -84,7 +84,7 @@
         }
     },
     "about": {
-        "heroTitle": "Về fAI",
+        "heroTitle": "Về <1>fAI</1>",
         "heroSubtitle": "Tiên phong các giải pháp AI giúp chuyển đổi doanh nghiệp và định hình tương lai công nghệ",
         "joinTeam": "Gia nhập đội ngũ",
         "ourWork": "Dự án của chúng tôi",
@@ -155,10 +155,12 @@
         "enrollNow": "Đăng ký Ngay",
         "courseContent": "Nội dung khóa học:"
     },
-    "ai_projects": {
-        "heroTitle": "Dự án AI",
-        "heroSubtitle": "Các dự án AI biến dữ liệu thành các giải pháp thực tế giúp các tổ chức làm việc thông minh hơn, nhanh hơn và đưa ra quyết định tốt hơn. Bằng cách kết hợp học máy, tự động hóa và phân tích nâng cao, AI có thể khám phá các mẫu trong thông tin phức tạp, dự đoán kết quả, cá nhân hóa trải nghiệm và tối ưu hóa hoạt động.",
-        "readMore": "Đọc thêm →"
+    "ai_products": {
+        "heroTitle": "Sản phẩm AI",
+        "heroSubtitle": "Các sản phẩm AI của chúng tôi biến dữ liệu thành các giải pháp thực tế giúp các tổ chức làm việc thông minh hơn, nhanh hơn và đưa ra quyết định tốt hơn. Bằng cách kết hợp học máy, tự động hóa và phân tích nâng cao, AI có thể khám phá các mẫu trong thông tin phức tạp, dự đoán kết quả, cá nhân hóa trải nghiệm và tối ưu hóa hoạt động.",
+        "readMore": "Đọc thêm →",
+        "results": "Kết quả",
+        "benefits": "Lợi ích"
     },
     "careers": {
         "heroTitle": "Gia nhập đội ngũ",
@@ -219,42 +221,42 @@
         "services": {
             "1": {
                 "title": "Phát triển AI/Machine Learning",
-                "desc": "Các giải pháp trí tuệ nhân tạo và máy học tùy chỉnh phù hợp với nhu cầu kinh doanh của bạn. Chúng tôi xây dựng các hệ thống thông minh có khả năng học hỏi và thích ứng.",
+                "desc": "Chúng tôi bắt đầu từ một vấn đề cụ thể, kiểm tra dữ liệu của bạn có đáp ứng được không, rồi chạy thử bản mẫu nhỏ cùng đội ngũ của bạn. Nếu hiệu quả, chúng tôi huấn luyện mô hình hoàn chỉnh, kết nối với phần mềm sẵn có và theo dõi sau khi vận hành.",
                 "features": [
-                    "Học sâu",
-                    "Mạng nơ-ron",
-                    "Huấn luyện mô hình",
-                    "Tích hợp AI"
+                    "Đánh giá dữ liệu",
+                    "Làm bản mẫu & thử nghiệm",
+                    "Tích hợp hệ thống",
+                    "Theo dõi & huấn luyện lại"
                 ]
             },
             "2": {
                 "title": "Xử lý ngôn ngữ tự nhiên",
-                "desc": "Giải pháp NLP tiên tiến để phân tích văn bản, phân tích cảm xúc, chatbot và hiểu ngôn ngữ để nâng cao tương tác khách hàng.",
+                "desc": "Chatbot và trợ lý trả lời dựa trên chính tài liệu, quy định và câu hỏi thường gặp của bạn, bằng tiếng Việt hoặc tiếng Anh. Hệ thống còn phân loại yêu cầu, tóm tắt văn bản dài và chuyển cho nhân viên khi câu hỏi cần người xử lý.",
                 "features": [
-                    "Phân tích văn bản",
-                    "Chatbot",
-                    "Phân tích cảm xúc",
-                    "Mô hình ngôn ngữ"
+                    "Chatbot & giọng nói AI",
+                    "Trả lời theo tài liệu của bạn",
+                    "Chuyển tiếp cho nhân viên",
+                    "Tóm tắt văn bản"
                 ]
             },
             "3": {
                 "title": "Thị giác máy tính",
-                "desc": "Hệ thống thị giác máy tính tiên tiến để nhận dạng hình ảnh, phát hiện đối tượng, nhận diện khuôn mặt và phân tích dữ liệu hình ảnh.",
+                "desc": "Phần mềm đọc biểu mẫu, hóa đơn, giấy tờ tùy thân đã quét và chuyển thành dữ liệu dùng được ngay. Hệ thống còn so sánh chữ ký và cảnh báo dấu hiệu chỉnh sửa, để nhân viên chỉ cần xem lại các trường hợp bất thường.",
                 "features": [
-                    "Nhận dạng hình ảnh",
-                    "Phát hiện đối tượng",
-                    "Nhận diện khuôn mặt",
-                    "Phân tích video"
+                    "Đọc giấy tờ (OCR)",
+                    "So sánh chữ ký",
+                    "Cảnh báo giả mạo",
+                    "Phân loại hình ảnh"
                 ]
             },
             "4": {
                 "title": "Phân tích dữ liệu & BI",
-                "desc": "Chuyển đổi dữ liệu của bạn thành thông tin chi tiết có thể hành động với các giải pháp phân tích và trí tuệ doanh nghiệp được hỗ trợ bởi AI.",
+                "desc": "Chúng tôi gom dữ liệu từ bảng tính, hệ thống bán hàng và vận hành vào một bảng theo dõi rõ ràng, rồi thêm dự báo cho các chỉ số như nhu cầu hay doanh thu. Mỗi dự báo đi kèm mức sai số, để bạn biết nên tin đến đâu.",
                 "features": [
-                    "Phân tích dự đoán",
-                    "Trực quan hóa dữ liệu",
-                    "Thông tin chi tiết thời gian thực",
-                    "Bảng điều khiển tùy chỉnh"
+                    "Làm sạch dữ liệu",
+                    "Bảng theo dõi",
+                    "Dự báo",
+                    "Báo cáo định kỳ"
                 ]
             },
             "5": {
@@ -395,15 +397,6 @@
             }
         },
         "portfolio": {
-            "categories": {
-                "All": "Tất cả",
-                "Healthcare": "Y tế",
-                "Finance": "Tài chính",
-                "Retail": "Bán lẻ",
-                "Manufacturing": "Sản xuất",
-                "Education": "Giáo dục",
-                "Customer Service": "Dịch vụ khách hàng"
-            },
             "1": {
                 "title": "AI Chẩn đoán Y tế",
                 "desc": "Hệ thống chẩn đoán hỗ trợ AI giúp bác sĩ xác định bệnh với độ chính xác 95%.",
@@ -433,6 +426,15 @@
                 "title": "Chatbot Dịch vụ Khách hàng",
                 "desc": "Chatbot thông minh xử lý hơn 10.000 truy vấn của khách hàng hàng ngày.",
                 "results": "Giải quyết 80% truy vấn, sẵn sàng 24/7"
+            },
+            "categories": {
+                "All": "Tất cả",
+                "Healthcare": "Y tế",
+                "Finance": "Tài chính",
+                "Retail": "Bán lẻ",
+                "Manufacturing": "Sản xuất",
+                "Education": "Giáo dục",
+                "Customer Service": "Dịch vụ khách hàng"
             }
         },
         "careers": {
@@ -525,50 +527,94 @@
                 "category": "Dịch vụ khách hàng"
             }
         },
-        "ai_projects": {
-            "categories": {
-                "All": "Tất cả",
-                "Healthcare": "Y tế",
-                "Education": "Giáo dục",
-                "Government": "Chính phủ"
-            },
-            "1": {
-                "title": "Chatbot Y tế",
-                "desc": "Chatbot y tế là một trợ lý phần mềm có thể trò chuyện với người dùng để cung cấp hỗ trợ liên quan đến sức khỏe và thông tin về bệnh tim mạch, tiểu đường và thai sản.",
-                "category": "Healthcare",
+        "ai_products": {
+            "chatbot": {
+                "title": "Chatbot thông minh",
+                "desc": "Trợ lý ảo trò chuyện tự nhiên với người dùng: cung cấp thông tin sức khỏe về tim mạch, tiểu đường, thai sản, và tư vấn tuyển sinh đại học cho học sinh, phụ huynh.",
+                "category": "Chatbot",
                 "tags": [
-                    "NLP",
                     "Y tế",
-                    "Trợ lý AI"
+                    "Tuyển sinh",
+                    "NLP"
                 ],
-                "results": "Giảm 40% tải hỗ trợ, sẵn sàng 24/7"
+                "results": "Giảm 40% tải hỗ trợ, hỗ trợ 5000+ sinh viên"
             },
-            "2": {
-                "title": "Chatbot Tư vấn Tuyển sinh",
-                "desc": "Trợ lý ảo giúp sinh viên tương lai và phụ huynh nhận thông tin và hướng dẫn về quy trình tuyển sinh của trường đại học.",
-                "category": "Education",
+            "retail": {
+                "title": "Trợ lý AI cho bán lẻ",
+                "desc": "Giúp khách tìm đúng sản phẩm bằng cách hỏi nhu cầu, so sánh các lựa chọn và gợi ý món phù hợp đi kèm. Với nhân viên cửa hàng, trợ lý trả lời nhanh về tồn kho, giá, khuyến mãi và tổng hợp những điều khách hỏi nhiều nhất.",
+                "category": "Bán lẻ",
                 "tags": [
-                    "NLP",
-                    "Giáo dục",
-                    "Tự động hóa"
+                    "Tư vấn sản phẩm",
+                    "Gợi ý mua kèm",
+                    "Hỏi đáp tồn kho & giá",
+                    "Hiểu khách hàng"
                 ],
-                "results": "Hỗ trợ 5000+ sinh viên, tăng 30% đơn đăng ký"
+                "benefits": "Tư vấn sản phẩm nhanh hơn, giảm việc lặp lại cho nhân viên"
             },
-            "3": {
-                "title": "Hệ thống Tạo Câu hỏi Trắc nghiệm",
-                "desc": "Hệ thống tạo câu hỏi trắc nghiệm (MCQ) nhanh chóng từ tài liệu PDF/ghi chú thay vì viết thủ công từng câu hỏi.",
-                "category": "Education",
+            "insurance": {
+                "title": "Thẩm định hồ sơ bảo hiểm",
+                "desc": "Đọc đơn yêu cầu, hóa đơn và giấy tờ y tế, rồi đối chiếu với điều khoản hợp đồng để gợi ý hồ sơ có đủ điều kiện được đền bù hay không, kèm lý do. Giấy tờ giả mạo, chữ ký không khớp và dấu hiệu gian lận được cảnh báo để thẩm định viên đưa ra quyết định cuối cùng.",
+                "category": "Bảo hiểm",
                 "tags": [
-                    "OCR",
-                    "NLP",
-                    "Đánh giá"
+                    "Kiểm tra hồ sơ",
+                    "Phát hiện giả mạo",
+                    "Phát hiện gian lận",
+                    "Kiểm tra chữ ký"
                 ],
-                "results": "Tiết kiệm 90% thời gian tạo đề"
+                "benefits": "Sàng lọc hồ sơ nhanh hơn, cảnh báo sớm giấy tờ đáng ngờ"
             },
-            "4": {
+            "support": {
+                "title": "Chăm sóc khách hàng bằng AI",
+                "desc": "Giúp khách hàng đặt lịch, kiểm tra lịch khám và được giải đáp các câu hỏi thường gặp, qua tin nhắn hoặc giọng nói AI.",
+                "category": "Chăm sóc khách hàng",
+                "tags": [
+                    "Đặt lịch",
+                    "Giọng nói AI",
+                    "Kiểm tra lịch khám",
+                    "Hỏi đáp"
+                ],
+                "benefits": "Hỗ trợ khách 24/7, giảm cuộc gọi lặp lại cho nhân viên"
+            },
+            "securities": {
+                "title": "Trợ lý phân tích chứng khoán",
+                "desc": "Hỏi đáp về cổ phiếu, so sánh và đánh giá các mã, xem dự đoán xu hướng tương lai để tham khảo khi ra quyết định.",
+                "category": "Tài chính",
+                "tags": [
+                    "Hỏi đáp",
+                    "So sánh",
+                    "Đánh giá",
+                    "Dự đoán"
+                ],
+                "benefits": "Giảm thời gian tìm thông tin, dễ so sánh các mã"
+            },
+            "education": {
+                "title": "AI cho giáo dục",
+                "desc": "Gia sư AI đồng hành cùng học sinh trong việc học, và bộ công cụ giúp giáo viên thiết kế khóa học, ra đề và chấm bài.",
+                "category": "Giáo dục",
+                "tags": [
+                    "Gia sư AI",
+                    "Thiết kế khóa học",
+                    "Ra đề",
+                    "Chấm bài"
+                ],
+                "benefits": "Giáo viên có thêm thời gian giảng dạy, học sinh được hỗ trợ ngoài giờ học"
+            },
+            "robot": {
+                "title": "Robot lễ tân",
+                "desc": "Robot chào đón và giao tiếp với khách tại khách sạn, spa, resort, giới thiệu dịch vụ và trả lời các câu hỏi về dịch vụ.",
+                "category": "Khách sạn & nghỉ dưỡng",
+                "tags": [
+                    "Khách sạn",
+                    "Spa",
+                    "Resort",
+                    "Giới thiệu dịch vụ"
+                ],
+                "benefits": "Phục vụ khách đồng đều, giảm tải cho quầy lễ tân giờ cao điểm"
+            },
+            "government": {
                 "title": "Hệ thống Gợi ý Dịch vụ Công",
                 "desc": "Hệ thống gợi ý cho Thành phố Thông minh giúp cư dân và doanh nghiệp khám phá các dịch vụ công phù hợp vào đúng thời điểm.",
-                "category": "Government",
+                "category": "Chính phủ",
                 "tags": [
                     "Gợi ý",
                     "Smart City",
@@ -578,7 +624,6 @@
             }
         },
         "courses": {
-            "courseContent": "Nội dung khóa học:",
             "1": {
                 "title": "Ứng dụng Công cụ AI vào Phát triển Khóa học",
                 "desc": "Khóa học này giúp giảng viên và người thiết kế khóa học sử dụng các công cụ AI hiện đại để xây dựng các khóa học chất lượng cao nhanh hơn, mà không làm giảm tính chính xác học thuật hoặc mục đích giảng dạy. Bạn sẽ học các nguyên tắc cơ bản của kỹ thuật nhắc lệnh (prompt engineering) để giao tiếp rõ ràng với các hệ thống AI và nhận được kết quả hữu ích, chính xác. Sau đó, bạn sẽ áp dụng các kỹ năng đó vào các nhiệm vụ giảng dạy thực tế: tạo đề cương khóa học, thiết kế tài liệu bài giảng và tạo hoặc cải thiện video hướng dẫn.",
@@ -615,7 +660,8 @@
                     "Cơ bản về lập biểu đồ",
                     "Trực quan hóa ứng dụng"
                 ]
-            }
+            },
+            "courseContent": "Nội dung khóa học:"
         }
     }
 }

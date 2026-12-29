@@ -4,6 +4,7 @@ import { Navbar, Nav, Container } from 'react-bootstrap';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from './LanguageSwitcher';
+import logo from '../assets/brand/logo.svg';
 import './Header.css';
 
 const Header = () => {
@@ -28,8 +29,7 @@ const Header = () => {
     const navLinks = [
         { path: '/', label: t('header.home') },
         { path: '/about', label: t('header.about') },
-        { path: '/ai-projects', label: t('header.resources') },
-        { path: '/courses', label: t('header.courses') },
+        { path: '/ai-products', label: t('header.products') },
         { path: '/contact', label: t('header.contact') }
     ];
 
@@ -38,8 +38,7 @@ const Header = () => {
             <Navbar expand="lg" className="py-3 w-100">
                 <Container>
                     <Navbar.Brand as={Link} to="/" className="brand">
-                        <span className="brand-icon">f</span>
-                        <span className="brand-text">AI</span>
+                        <img src={logo} alt="fAI" className="brand-logo" />
                     </Navbar.Brand>
 
                     <button

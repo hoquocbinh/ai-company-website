@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-labelledby="codex5-title">
+  <title id="codex5-title">fAI — Beyond the Frame</title>
+  <g id="codex5-symbol">
+    <path fill="#111827" d="M41 150 V55 H100 L90 70 H56 V150 Z M192 90 V185 H123 L133 170 H177 V90 Z"/>
+    <path fill="#DC2626" d="M49 188 C72 188 77 177 83 152 L91 118 H67 L71 103 H94
+      C104 61 125 34 167 34 C178 34 192 36 201 41 L194 72 H179 C178 56 174 49 164 49
+      C147 49 139 72 132 103 H164 L160 118 H129 L120 155
+      C111 192 92 205 46 205 Z"/>
+  </g>
+  <g id="codex5-name" fill="#111827">
+    <path d="M220 179 V171 L232 168 V110 H219 V100 L232 97 V94
+      C232 67 247 53 273 53 Q288 53 300 58 V80 H290
+      Q286 63 275 63 Q256 63 256 92 V97 H279 V110 H256 V168 L268 171 V179 Z"/>
+    <path fill-rule="evenodd" d="M276 179 V171 L285 168 L325 71 H338 L377 168 L386 171 V179 H337 V171
+      L349 168 L340 146 H307 L298 168 L310 171 V179 Z M311 135 H336 L323.5 103 Z"/>
+    <path d="M394 72 H442 V80 L431 83 V168 L442 171 V179 H394 V171 L405 168 V83 L394 80 Z"/>
+  </g>
+</svg>

@@ -1,6 +1,7 @@
 import { Container, Row, Col } from 'react-bootstrap';
-import { useTranslation } from 'react-i18next';
+import { Trans, useTranslation } from 'react-i18next';
 import Hero from '../components/Hero';
+import BrandName from '../components/BrandName';
 import TeamCard from '../components/TeamCard';
 import { teamData } from '../data/teamData';
 import { FaEye, FaBullseye, FaHeart } from 'react-icons/fa';
@@ -17,7 +18,7 @@ const About = () => {
     return (
         <div className="about-page">
             <Hero
-                title={t('about.heroTitle')}
+                title={<Trans i18nKey="about.heroTitle" components={{ 1: <BrandName /> }} />}
                 subtitle={t('about.heroSubtitle')}
                 primaryButtonText={t('about.joinTeam')}
                 primaryButtonLink="/careers"

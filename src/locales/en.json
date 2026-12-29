@@ -5,16 +5,16 @@
         "services": "Services",
         "solutions": "Solutions",
         "portfolio": "Portfolio",
-        "resources": "AI Projects",
+        "products": "AI Products",
         "courses": "AI Courses",
         "contact": "Contact",
         "getStarted": "Get Started"
     },
     "hero": {
         "title": "Power Your Business with AI Innovation",
-        "subtitle": "We build cutting-edge AI solutions that drive growth, efficiency, and competitive advantage for companies.",
+        "subtitle": "We build AI solutions for businesses: chatbots that answer your customers around the clock, tools that check insurance claims and detect forged documents, and assistants for retail, finance, education and hospitality. We work with your team from the first idea to daily use.",
         "cta": "Start Your AI Journey",
-        "ctaSecondary": "Explore Our Work"
+        "ctaSecondary": "View AI Products"
     },
     "home": {
         "stats": {
@@ -43,8 +43,8 @@
         },
         "services": {
             "title": "Our <1>AI Services</1>",
-            "subtitle": "Comprehensive AI solutions tailored to your business needs",
-            "btn": "View All Services"
+            "subtitle": "We build AI around the work your team already does, such as answering customers, checking documents and reading data, then connect it to the systems you use today.",
+            "btn": "View Our AI Products"
         },
         "whyChoose": {
             "title": "Why Choose <1>fAI</1>",
@@ -83,7 +83,7 @@
         }
     },
     "about": {
-        "heroTitle": "About fAI",
+        "heroTitle": "About <1>fAI</1>",
         "heroSubtitle": "Pioneering AI solutions that transform businesses and shape the future of technology",
         "joinTeam": "Join Our Team",
         "ourWork": "Our Work",
@@ -154,10 +154,12 @@
         "enrollNow": "Enroll Now",
         "courseContent": "Course Content:"
     },
-    "ai_projects": {
-        "heroTitle": "AI Projects",
-        "heroSubtitle": "AI projects turn data into practical solutions that help organizations work smarter, move faster, and make better decisions. By combining machine learning, automation, and advanced analytics, AI can uncover patterns in complex information, predict outcomes, personalize experiences, and streamline operations.",
-        "readMore": "Read More \u2192"
+    "ai_products": {
+        "heroTitle": "AI Products",
+        "heroSubtitle": "Our AI products turn data into practical solutions that help organizations work smarter, move faster, and make better decisions. By combining machine learning, automation, and advanced analytics, AI can uncover patterns in complex information, predict outcomes, personalize experiences, and streamline operations.",
+        "readMore": "Read More →",
+        "results": "Results",
+        "benefits": "Benefits"
     },
     "contact": {
         "heroTitle": "Get In Touch",
@@ -177,7 +179,7 @@
         "desc": "Leading AI solutions provider, transforming businesses with cutting-edge artificial intelligence and machine learning technologies.",
         "quickLinks": "Quick Links",
         "services": "Services",
-        "resources": "AI Projects",
+        "resources": "AI Products",
         "contact": "Contact",
         "privacy": "Privacy Policy",
         "terms": "Terms of Service",
@@ -192,42 +194,42 @@
         "services": {
             "1": {
                 "title": "AI/Machine Learning Development",
-                "desc": "Custom artificial intelligence and machine learning solutions tailored to your business needs. We build intelligent systems that learn and adapt.",
+                "desc": "We start with one concrete problem, check whether your data can support a solution, and test a small prototype with your team. If it works, we train the full model, connect it to your software and keep monitoring it after launch.",
                 "features": [
-                    "Deep Learning",
-                    "Neural Networks",
-                    "Model Training",
-                    "AI Integration"
+                    "Data Assessment",
+                    "Prototype & Testing",
+                    "System Integration",
+                    "Monitoring & Retraining"
                 ]
             },
             "2": {
                 "title": "Natural Language Processing",
-                "desc": "Advanced NLP solutions for text analysis, sentiment analysis, chatbots, and language understanding to enhance customer interactions.",
+                "desc": "Chatbots and assistants that answer from your own documents, policies and FAQs, in Vietnamese or English. They can also sort incoming requests and summarise long texts, and pass a conversation to your staff when a question needs a person.",
                 "features": [
-                    "Text Analysis",
-                    "Chatbots",
-                    "Sentiment Analysis",
-                    "Language Models"
+                    "Chatbots & AI Voice",
+                    "Answers From Your Documents",
+                    "Handover to Staff",
+                    "Text Summaries"
                 ]
             },
             "3": {
                 "title": "Computer Vision",
-                "desc": "Cutting-edge computer vision systems for image recognition, object detection, facial recognition, and visual data analysis.",
+                "desc": "Software that reads scanned forms, invoices and ID papers and turns them into data you can use. It can also compare signatures and flag signs of editing, so your staff only need to review the unusual cases.",
                 "features": [
-                    "Image Recognition",
-                    "Object Detection",
-                    "Facial Recognition",
-                    "Video Analysis"
+                    "Document Reading (OCR)",
+                    "Signature Comparison",
+                    "Forgery Warning Signs",
+                    "Image Classification"
                 ]
             },
             "4": {
                 "title": "Data Analytics",
-                "desc": "Transform your data into actionable insights with our advanced analytics and business intelligence solutions powered by AI.",
+                "desc": "We bring data from spreadsheets, sales and operations systems into one clear dashboard, then add forecasts for figures such as demand or revenue. Each forecast comes with its margin of error, so you know how far to rely on it.",
                 "features": [
-                    "Predictive Analytics",
-                    "Data Visualization",
-                    "Real-time Insights",
-                    "Custom Dashboards"
+                    "Data Cleaning",
+                    "Dashboards",
+                    "Forecasting",
+                    "Regular Reports"
                 ]
             },
             "5": {
@@ -368,15 +370,6 @@
             }
         },
         "portfolio": {
-            "categories": {
-                "All": "All",
-                "Healthcare": "Healthcare",
-                "Finance": "Finance",
-                "Retail": "Retail",
-                "Manufacturing": "Manufacturing",
-                "Education": "Education",
-                "Customer Service": "Customer Service"
-            },
             "1": {
                 "title": "Healthcare Diagnosis AI",
                 "desc": "AI-powered diagnostic system that assists doctors in identifying diseases with 95% accuracy.",
@@ -406,49 +399,102 @@
                 "title": "Customer Service Chatbot",
                 "desc": "Intelligent chatbot handling 10,000+ customer queries daily.",
                 "results": "80% query resolution, 24/7 availability"
-            }
-        },
-        "ai_projects": {
+            },
             "categories": {
                 "All": "All",
                 "Healthcare": "Healthcare",
+                "Finance": "Finance",
+                "Retail": "Retail",
+                "Manufacturing": "Manufacturing",
                 "Education": "Education",
-                "Government": "Government"
-            },
-            "1": {
-                "title": "Healthcare Chatbot",
-                "desc": "A healthcare chatbot is a software assistant that can converse with users to provide health-related support and information on cardiovascular disease, diabetes, and maternity-related concerns.",
-                "category": "Healthcare",
+                "Customer Service": "Customer Service"
+            }
+        },
+        "ai_products": {
+            "chatbot": {
+                "title": "Intelligent Chatbot",
+                "desc": "A virtual assistant that talks naturally with your users. It provides health information on cardiovascular disease, diabetes and maternity, and guides prospective students and parents through university admissions.",
+                "category": "Chatbot",
                 "tags": [
-                    "NLP",
                     "Healthcare",
-                    "AI Assistant"
+                    "Admissions",
+                    "NLP"
                 ],
-                "results": "Reduced support load by 40%, 24/7 availability"
+                "results": "Reduced support load by 40%, assisted 5000+ students"
             },
-            "2": {
-                "title": "Admissions Counseling Chatbot",
-                "desc": "An Admissions Counseling Chatbot is a virtual assistant that helps prospective students and parents get information and guidance about a university’s admissions process.",
+            "retail": {
+                "title": "Retail AI Assistant",
+                "desc": "Helps shoppers find the right product by asking what they need, comparing options and suggesting items that go well together. For store teams, it answers questions about stock, prices and promotions, and summarises what customers ask about most.",
+                "category": "Retail",
+                "tags": [
+                    "Product Advice",
+                    "Recommendations",
+                    "Stock & Price Q&A",
+                    "Customer Insights"
+                ],
+                "benefits": "Faster product advice, less repetitive work for store staff"
+            },
+            "insurance": {
+                "title": "Insurance Claim Assessment",
+                "desc": "Reads claim forms, invoices and medical papers, then checks them against the policy terms to suggest whether a claim qualifies for compensation and why. Forged documents, mismatched signatures and signs of fraud are flagged for your assessors, who make the final decision.",
+                "category": "Insurance",
+                "tags": [
+                    "Claim Validation",
+                    "Document Forgery",
+                    "Fraud Detection",
+                    "Signature Check"
+                ],
+                "benefits": "Faster claim screening, early warning of suspicious documents"
+            },
+            "support": {
+                "title": "AI Customer Support",
+                "desc": "Helps customers book appointments, check their medical visit schedule and get answers to common questions, by chat or with an AI voice.",
+                "category": "Customer Support",
+                "tags": [
+                    "Booking",
+                    "AI Voice",
+                    "Schedule Lookup",
+                    "Q&A"
+                ],
+                "benefits": "Support around the clock, fewer repetitive calls for your team"
+            },
+            "securities": {
+                "title": "Securities Analysis Assistant",
+                "desc": "Ask questions about stocks, compare and evaluate them side by side, and view forecasts of future trends to support your own decisions.",
+                "category": "Finance",
+                "tags": [
+                    "Q&A",
+                    "Comparison",
+                    "Evaluation",
+                    "Forecasting"
+                ],
+                "benefits": "Less time gathering information, easier side-by-side comparison"
+            },
+            "education": {
+                "title": "AI for Education",
+                "desc": "An AI tutor that supports students as they learn, and a set of tools that helps teachers design courses, write exams and grade work.",
                 "category": "Education",
                 "tags": [
-                    "NLP",
-                    "Education",
-                    "Automation"
+                    "AI Tutor",
+                    "Course Design",
+                    "Exam Creation",
+                    "Grading"
                 ],
-                "results": "Assisted 5000+ students, 30% increase in applications"
+                "benefits": "More time for teaching, support for students outside class hours"
             },
-            "3": {
-                "title": "MCQ Generation System",
-                "desc": "Multiple-choice questions (MCQs) generation system that quickly produces MCQs from PDFs/notes instead of writing every question manually.",
-                "category": "Education",
+            "robot": {
+                "title": "Receptionist Robot",
+                "desc": "A robot that greets and talks with guests at hotels, spas and resorts, introduces your services and answers questions about them.",
+                "category": "Hospitality",
                 "tags": [
-                    "OCR",
-                    "NLP",
-                    "Assessment"
+                    "Hotel",
+                    "Spa",
+                    "Resort",
+                    "Service Introduction"
                 ],
-                "results": "90% time saved in quiz creation"
+                "benefits": "Consistent guest service, less load on the front desk at busy times"
             },
-            "4": {
+            "government": {
                 "title": "Government Service Recommender",
                 "desc": "Recommendation system for Smart Cities that helps residents and businesses discover the right public services at the right time.",
                 "category": "Government",
@@ -461,7 +507,6 @@
             }
         },
         "courses": {
-            "courseContent": "Course Content:",
             "1": {
                 "title": "Applying AI Tools to Course Development",
                 "desc": "This course helps instructors and course designers use modern AI tools to build higher-quality courses faster, without sacrificing academic rigor or instructional intent. You will learn the fundamentals of prompt engineering so you can communicate clearly with AI systems and consistently get useful, accurate outputs. Then, you will apply those skills to real teaching tasks: generating a course outline, designing lecture materials, and creating or improving instructional videos.",
@@ -498,7 +543,8 @@
                     "Charting fundamentals",
                     "Applied Visualizations"
                 ]
-            }
+            },
+            "courseContent": "Course Content:"
         }
     }
 }

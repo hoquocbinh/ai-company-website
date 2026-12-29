@@ -16,7 +16,7 @@ export const teamData = [
         name: "Prof. Nguyen Ho",
         position: "Head of AI Department",
         bio: "Expert in Deep Learning and Machine Learning. Professor at Loyola Maryland, USA.",
-        image: "/assets/team/prof_nguyen_ho.png",
+        image: "/assets/team/prof_nguyen_ho.jpg",
         social: {
             linkedin: "#",
             twitter: "#",

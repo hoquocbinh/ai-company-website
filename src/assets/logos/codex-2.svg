@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-labelledby="codex2-title">
+  <title id="codex2-title">fAI — Dialogue</title>
+  <g id="codex2-symbol">
+    <path fill="#DC2626" d="M40 91 Q40 44 87 44 H159 Q192 44 202 71 H151
+      Q101 71 101 114 H77 V140 H101 V177 L63 201 V171 Q40 161 40 130 Z"/>
+    <path fill="#991B1B" d="M202 97 V130 Q202 177 155 177 H131 V140 H164 V114
+      H131 Q131 97 151 97 Z"/>
+  </g>
+  <g id="codex2-name" fill="#111827">
+    <path d="M247 168 V114 H239 A11 11 0 0 1 239 92 H247
+      C249 68 264 56 287 56 H298 A11 11 0 0 1 298 78 H287
+      Q273 78 271 92 H293 A11 11 0 0 1 293 114 H271 V168 A12 12 0 0 1 247 168 Z"/>
+    <path fill-rule="evenodd" d="M296 163 L330 84 C333 77 338 73 346 73
+      C354 73 359 77 362 84 L396 163 C403 179 380 187 374 173
+      L368 158 H324 L318 173 C312 187 289 179 296 163 Z M332 137 H360 L346 102 Z"/>
+    <path d="M412 86 A12.5 12.5 0 0 1 437 86 V167.5 A12.5 12.5 0 0 1 412 167.5 Z"/>
+  </g>
+</svg>

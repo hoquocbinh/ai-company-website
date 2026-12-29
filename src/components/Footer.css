@@ -17,29 +17,6 @@
     margin-bottom: 1rem;
 }
 
-.footer-brand .brand-icon {
-    font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', 'Permanent Marker', sans-serif;
-    color: var(--white);
-    font-size: 2.2rem;
-    font-weight: 900;
-    margin: 0;
-    margin-right: -0.3rem;
-    line-height: 1;
-}
-
-.footer-brand .brand-text {
-    font-family: 'Inter', 'Arial', sans-serif;
-    font-size: 2.2rem;
-    font-weight: 900;
-    color: var(--primary-red);
-    text-transform: uppercase;
-    margin-left: 0;
-    letter-spacing: -1px;
-    line-height: 1;
-    display: inline-block;
-    transform: translateY(3px);
-}
-
 .footer-description {
     color: rgba(255, 255, 255, 0.7);
     margin-bottom: 1.5rem;

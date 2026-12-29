@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
@@ -8,9 +8,12 @@ import About from './pages/About';
 import Services from './pages/Services';
 import Solutions from './pages/Solutions';
 import Portfolio from './pages/Portfolio';
-import AIProjects from './pages/AIProjects';
+import AIProducts from './pages/AIProducts';
 import Courses from './pages/Courses';
 import Contact from './pages/Contact';
+import Logos from './pages/Logos';
+import Links from './pages/Links';
+import ImageStyles from './pages/ImageStyles';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './index.css';
 
@@ -46,9 +49,13 @@ function App() {
             <Route path="/services" element={<Services />} />
             <Route path="/solutions" element={<Solutions />} />
             <Route path="/portfolio" element={<Portfolio />} />
-            <Route path="/ai-projects" element={<AIProjects />} />
+            <Route path="/ai-products" element={<AIProducts />} />
+            <Route path="/ai-projects" element={<Navigate to="/ai-products" replace />} />
             <Route path="/courses" element={<Courses />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/links" element={<Links />} />
+            <Route path="/logos" element={<Logos />} />
+            <Route path="/image-styles" element={<ImageStyles />} />
           </Routes>
         </main>
         <Footer />

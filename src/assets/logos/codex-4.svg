@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-labelledby="codex4-title">
+  <title id="codex4-title">fAI — Assembly</title>
+  <g id="codex4-symbol">
+    <path fill="#DC2626" d="M88 93 A54 54 0 0 1 142 39 V77 A16 16 0 0 0 126 93 Z"/>
+    <path fill="#111827" d="M151 39 H189 V77 H151 Z"/>
+    <path fill="#991B1B" d="M41 102 H79 V140 H41 Z"/>
+    <path fill="#DC2626" d="M88 102 H177 V140 H88 Z"/>
+    <path fill="#DC2626" d="M88 149 H126 V163 A38 38 0 0 1 88 201 Z"/>
+  </g>
+  <g id="codex4-name" fill="#111827">
+    <path d="M232 180 V114 H217 V93 H232 V85 Q232 57 260 57 H294 V78 H267
+      Q257 78 257 88 V93 H284 V114 H257 V180 Z"/>
+    <path fill-rule="evenodd" d="M272 180 L309 76 H341 L378 180 H352 L345.5 160 H304.5 L298 180 Z
+      M311 140 H339 L325 97 Z"/>
+    <path d="M385 76 H441 V97 H426 V159 H441 V180 H385 V159 H400 V97 H385 Z"/>
+  </g>
+</svg>

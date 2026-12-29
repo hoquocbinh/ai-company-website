@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-labelledby="codex3-title">
+  <title id="codex3-title">fAI — Throughline</title>
+  <g id="codex3-name">
+    <path fill="#111827" d="M81 201 V103 C81 60 104 37 150 37 H219 L201 70 H151
+      Q122 70 122 101 V201 Z"/>
+    <path fill="#111827" fill-rule="evenodd" d="M167 201 L247 52 H293 L373 201 H327 L301.5 150 H238.5 L213 201 Z M255 117 H285 L270 87 Z"/>
+    <path fill="#DC2626" d="M60 117 H285 L302 151 H42 Z"/>
+    <path fill="#111827" d="M395 52 H438 V201 H395 Z"/>
+  </g>
+</svg>

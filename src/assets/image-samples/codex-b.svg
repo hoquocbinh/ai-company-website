@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <filter id="ambient" x="-50%" y="-80%" width="200%" height="260%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="contact" x="-60%" y="-100%" width="220%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="deck" d="M199 354.483L501 180.123Q540 157.607 579 180.123L1001 423.765Q1040 446.282 1001 468.799L699 643.158Q660 665.675 621 643.158L199 399.517Q160 377 199 354.483Z"/>
+    <path id="paper" d="M18 0H264L342 78V331Q342 349 324 349H18Q0 349 0 331V18Q0 0 18 0Z"/>
+    <path id="shield" d="M0 0Q60 40 136 46V118C136 203 85 266 0 300C-85 266-136 203-136 118V46Q-60 40 0 0Z"/>
+    <path id="tick" d="M-85 137L-62 114L-19 152L59 80L82 103L-19 198Z"/>
+  </defs>
+  <rect width="1200" height="750" fill="#F9FAFB"/>
+
+  <!-- Plinth -->
+  <g transform="translate(0 -3)">
+  <use href="#deck" transform="translate(3 30)" fill="#111827" opacity=".15" filter="url(#ambient)"/>
+  <use href="#deck" transform="translate(0 24)" fill="#111827" opacity=".13" filter="url(#contact)"/>
+  <use href="#deck" y="22" fill="#E5E7EB"/>
+  <path fill="#E5E7EB" d="M179.5 377L600 477L1020.5 446.282V468.282Q1020.5 479.54 1001 490.799L699 665.158Q660 687.675 621 665.158L199 421.517Q179.5 410.258 179.5 399Z"/>
+  <path fill="#111827" opacity=".13" d="M660 590L1020.5 446.282V468.282Q1020.5 479.54 1001 490.799L699 665.158Q679.5 676.417 660 676.417Z"/>
+  <use href="#deck" fill="#FFFFFF"/>
+  <use href="#deck" transform="translate(28.8 19.76) scale(.952)" fill="#FEE2E2"/>
+  <g fill="#FFFFFF" opacity=".68" transform="matrix(.8660254 .5 -.8660254 .5 540 157.607)">
+    <path d="M75 21H77V418H75ZM147 21H149V418H147ZM219 21H221V418H219ZM291 21H293V418H291ZM363 21H365V418H363ZM435 21H437V418H435ZM507 21H509V418H507Z"/>
+    <path d="M24 75H553V77H24ZM24 147H553V149H24ZM24 219H553V221H24ZM24 291H553V293H24ZM24 363H553V365H24Z"/>
+  </g>
+  <!-- Ground shadows -->
+  <g fill="#111827">
+    <path d="M364 436L451 385L772 522L642 598Z" opacity=".16" filter="url(#ambient)"/>
+    <path d="M382 443L409 423L708 590L676 611Z" opacity=".28" filter="url(#contact)"/>
+    <ellipse cx="784" cy="557" rx="109" ry="30" transform="rotate(-30 784 557)" opacity=".22" filter="url(#ambient)"/>
+    <ellipse cx="750" cy="583" rx="38" ry="10" transform="rotate(-16 750 583)" opacity=".34" filter="url(#contact)"/>
+    <ellipse cx="589" cy="597" rx="30" ry="10" transform="rotate(-30 589 597)" opacity=".28" filter="url(#contact)"/>
+  </g>
+
+  <!-- Claim form. The depth vector in the face plane is (20,-20). -->
+  <g transform="matrix(.8660254 .5 0 1 388 94)">
+    <use href="#paper" x="20" y="-20" fill="#E5E7EB"/>
+    <path fill="#E5E7EB" d="M5.272 5.272L25.272-14.728Q30.544-20 38-20H284L362 58V311Q362 318.456 356.728 323.728L336.728 343.728L5.272 90Z"/>
+    <path fill="#111827" opacity=".17" d="M342 78L362 58V311Q362 318.456 356.728 323.728L336.728 343.728L328 314Z"/>
+    <path fill="#111827" opacity=".08" d="M264 0L284-20L362 58L342 78Z"/>
+    <use href="#paper" fill="#FFFFFF"/>
+    <path fill="#111827" opacity=".09" d="M264 0L342 78V107L272 82Q264 79 264 68Z"/>
+    <path fill="#E5E7EB" d="M264 0V61Q264 78 281 78H342Z"/>
+    <g fill="#DC2626" transform="translate(32 23) scale(.82)">
+      <path d="M36 6a4 4 0 0 1 8 0v6h-8zM36 38h8v24a15 15 0 0 1-30 0a4 4 0 0 1 8 0a7 7 0 0 0 14 0Z"/>
+      <path d="M0 47a40 40 0 0 1 80 0q-13-11-26 0q-14-11-28 0q-13-11-26 0Z"/>
+    </g>
+    <rect x="117" y="35" width="113" height="15" rx="7.5" fill="#111827"/>
+    <g fill="#E5E7EB">
+      <rect x="117" y="61" width="78" height="11" rx="5.5"/>
+      <rect x="32" y="105" width="278" height="4" rx="2"/>
+      <rect x="32" y="130" width="188" height="12" rx="6"/>
+      <rect x="32" y="156" width="226" height="12" rx="6"/>
+      <rect x="32" y="182" width="143" height="12" rx="6"/>
+      <rect x="32" y="294" width="213" height="5" rx="2.5"/>
+    </g>
+    <path fill="#111827" d="M109 275C135 268 155 255 163 252Q173 248 173 258L170 268Q187 250 190 260C194 270 203 269 242 262C246 261 246 266 242 267C212 276 192 280 186 268Q159 295 163 271L166 260Q135 276 109 280Z"/>
+    <ellipse cx="107" cy="270" rx="90" ry="84" fill="#111827" opacity=".13" filter="url(#ambient)"/>
+  </g>
+
+  <!-- Standing shield and raised check -->
+  <g transform="matrix(.8660254 -.5 0 1 758 291)">
+    <use href="#shield" x="-26" y="-26" fill="#991B1B"/>
+    <path fill="#991B1B" d="M-162 20L-136 46V118C-136 203-85 266 0 300L-26 274C-111 240-162 177-162 92Z"/>
+    <path fill="#DC2626" d="M-162 20Q-86 14-26-26Q34 14 110 20L136 46L10 99L-136 46Z"/>
+    <path fill="#FEE2E2" opacity=".46" d="M-162 20Q-86 14-26-26L0 0L-37 52L-136 46Z"/>
+    <path fill="#FEE2E2" opacity=".26" d="M-26-26Q34 14 110 20L136 46L31 75L0 0Z"/>
+    <use href="#shield" fill="#DC2626"/>
+    <path fill="#991B1B" opacity=".45" d="M0 0Q60 40 136 46V118C136 203 85 266 0 300Z"/>
+    <use href="#tick" x="-4" y="6" fill="#991B1B" opacity=".7" filter="url(#contact)"/>
+    <use href="#tick" fill="#E5E7EB"/>
+    <path fill="#E5E7EB" d="M-85 137L-62 114L-54 122L-77 145ZM-19 152L59 80L67 88L-11 160Z"/>
+    <use href="#tick" x="8" y="8" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Magnifier, parallel to the document -->
+  <g transform="matrix(.8660254 .5 0 1 435.6314 425.5)">
+    <g transform="matrix(.92307692 .38461538 -.38461538 .92307692 0 0)">
+      <path fill="#111827" d="M73 12V-12L82-34H129V-12L120 12Z"/>
+      <path fill="#E5E7EB" opacity=".34" d="M73-12L82-34H129L120-12Z"/>
+      <rect x="114.69" y="-46.54" width="100" height="46" rx="23" fill="#991B1B"/>
+      <path fill="#991B1B" d="M106-10L116-33Q119-46.54 137.69-46.54H191.69A23 23 0 0 1 213-14.8L203.3 8.75L154 11Z"/>
+      <path fill="#DC2626" d="M124-22L133.69-46.54H191.69Q200-46.54 207-40L197-17Z"/>
+      <path fill="#FEE2E2" opacity=".44" d="M125-23L134.69-46.54H191.69Q200-46.54 207-40L197-17H125Z"/>
+      <rect x="105" y="-23" width="100" height="46" rx="23" fill="#DC2626"/>
+      <path fill="#991B1B" d="M125-23V23H114Q105 23 105 14V-14Q105-23 114-23Z"/>
+      <path fill="#DC2626" d="M105-14L114.69-37.54Q114.69-46.54 123.69-46.54H134.69L125-23H114Q105-23 105-14Z"/>
+    </g>
+    <circle cx="17" cy="-17" r="86" fill="#111827"/>
+    <path fill="#111827" d="M-60.811-60.811L-43.811-77.811A86 86 0 0 1 77.811 43.811L60.811 60.811Z"/>
+    <path fill="#E5E7EB" opacity=".22" d="M-60.811-60.811L-43.811-77.811A86 86 0 0 1 77.811 43.811L60.811 60.811Z"/>
+    <path fill="#FFFFFF" opacity=".24" d="M-60.811-60.811L-43.811-77.811A86 86 0 0 1 67.5-86.61L50.5-69.61Z"/>
+    <circle r="86" fill="#111827"/>
+    <circle r="70" fill="#E5E7EB"/>
+    <path fill="#FFFFFF" d="M-43-55.23A70 70 0 0 1 55.23 43A70 70 0 0 1-43-55.23Z"/>
+    <path fill="#FEE2E2" d="M-53-16A59 59 0 0 1-20-54a3.5 3.5 0 0 1 3 7A52 52 0 0 0-46-14a3.5 3.5 0 0 1-7-2Z"/>
+    <rect x="-47" y="36" width="99" height="5" rx="2.5" fill="#FEE2E2"/>
+    <path transform="scale(.7) translate(-459 -461)" fill="#111827" d="M375 481C405 475 444 441 446 415C448 389 426 395 415 421C405 444 402 470 406 491C409 505 418 506 425 493L462 432C468 422 473 423 469 436L454 479C449 496 458 501 469 490L489 468C490 489 504 486 514 481L546 465C550 463 549 458 544 459L508 471C496 475 503 456 495 455C489 454 480 466 468 478L483 432C490 408 471 401 455 423L417 484C413 458 424 421 435 412C435 433 401 466 374 475Q369 479 375 481Z"/>
+  </g>
+  </g>
+</svg>

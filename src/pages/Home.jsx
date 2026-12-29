@@ -4,6 +4,7 @@ import aboutImage from '../assets/images/home/home-about.jpg';
 
 import { useTranslation, Trans } from 'react-i18next';
 import Hero from '../components/Hero';
+import BrandName from '../components/BrandName';
 import ServiceCard from '../components/ServiceCard';
 import { servicesData } from '../data/servicesData';
 import './Home.css';
@@ -17,9 +18,6 @@ const Home = () => {
             <Hero
                 title={t('hero.title')}
                 subtitle={t('hero.subtitle')}
-                primaryButtonText={t('hero.cta')}
-                secondaryButtonText={t('hero.ctaSecondary')}
-                secondaryButtonLink="/portfolio"
             />
 
             {/* Stats Section */}
@@ -33,7 +31,7 @@ const Home = () => {
                             <div className="about-image" data-aos="fade-right" data-aos-duration="800">
                                 <img
                                     src={aboutImage}
-                                    alt="AI Technology"
+                                    alt="Robotic arm placing a red cube on top of a staircase of white cubes"
                                     className="img-fluid rounded shadow-custom"
                                 />
                             </div>
@@ -70,8 +68,8 @@ const Home = () => {
                         </p>
                     </div>
                     <Row>
-                        {featuredServices.map((service, index) => (
-                            <Col lg={3} md={6} key={service.id} className="mb-4">
+                        {featuredServices.map((service) => (
+                            <Col md={6} key={service.id} className="mb-4">
                                 <ServiceCard service={{
                                     ...service,
                                     title: t(`data.services.${service.id}.title`),
@@ -81,7 +79,11 @@ const Home = () => {
                             </Col>
                         ))}
                     </Row>
-
+                    <div className="text-center mt-4">
+                        <Link to="/ai-products" className="btn btn-primary">
+                            {t('home.services.btn')}
+                        </Link>
+                    </div>
                 </Container>
             </section>
 
@@ -90,7 +92,7 @@ const Home = () => {
                 <Container>
                     <div className="section-header text-center mb-5">
                         <h2 className="section-title" data-aos="fade-up">
-                            <Trans i18nKey="home.whyChoose.title" components={{ 1: <span className="gradient-text" /> }} />
+                            <Trans i18nKey="home.whyChoose.title" components={{ 1: <BrandName /> }} />
                         </h2>
                         <p className="section-description" data-aos="fade-up" data-aos-delay="100">
                             {t('home.whyChoose.subtitle')}
