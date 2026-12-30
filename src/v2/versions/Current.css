@@ -1,0 +1,533 @@
+/* The current site's look (white, pale red, brand red, ink, Be Vietnam Pro) with a new layout. */
+.m6 {
+    --ink: #111827;
+    --pink: #FEE2E2;
+    --rule: #E5E7EB;
+    --line: #858C99;
+    --round: 8px;
+    --gap: clamp(4rem, 8vw, 7rem);
+    background: #fff;
+    color: #4B5563;
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.m6 h1,
+.m6 h2,
+.m6 h3,
+.m6 strong {
+    color: var(--ink);
+}
+
+.m6 h1 {
+    font-size: clamp(2.3rem, 4.6vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.14;
+}
+
+.m6 h2 {
+    font-size: clamp(1.75rem, 3vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.m6 h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.m6-wrap {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.m6-section {
+    padding-top: var(--gap);
+}
+
+.m6-link {
+    color: #B91C1C;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.m6 .m6-link:hover {
+    color: var(--ink);
+}
+
+.m6-lead {
+    max-width: 60ch;
+    padding-top: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Header */
+.m6-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fff;
+    box-shadow: 0 1px 0 var(--rule);
+}
+
+.m6-bar .m6-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 76px;
+}
+
+.m6-bar img,
+.m6-end img {
+    display: block;
+    height: 38px;
+}
+
+.m6-bar nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.m6-bar nav > a:not(.mv-button) {
+    padding-block: 0.7rem;
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.m6-bar nav > a:not(.mv-button):hover,
+.m6-bar nav > a.active {
+    color: #B91C1C;
+}
+
+.m6-bar nav > a.active {
+    box-shadow: inset 0 -3px var(--accent);
+}
+
+.m6-bar .mv-button {
+    min-height: 46px;
+    padding-inline: 1.25rem;
+}
+
+.m6-bar .mv-lang {
+    color: var(--ink);
+}
+
+.m6-menu {
+    display: none;
+    min-height: 44px;
+    padding-inline: 1rem !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--round);
+    color: var(--ink) !important;
+    font-weight: 600 !important;
+}
+
+/* Hero: text and picture share one pink field, the picture runs off the edge. */
+.m6-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    background: var(--pink);
+}
+
+.m6-hero > div {
+    align-self: center;
+    padding: clamp(3rem, 6vw, 5rem) clamp(2rem, 4vw, 4rem) clamp(3rem, 6vw, 5rem) max(clamp(1.25rem, 4vw, 2.5rem), calc((100vw - 1280px) / 2 + 2.5rem));
+}
+
+.m6-hero p {
+    max-width: 46ch;
+    padding-block: 1.25rem 2rem;
+    font-size: 1.2rem;
+    color: #374151;
+}
+
+.m6-hero > img {
+    width: 100%;
+    height: 100%;
+    max-height: 640px;
+    min-height: 480px;
+    object-fit: cover;
+    object-position: 62% 50%;
+    border-top-left-radius: 48px;
+}
+
+/* Products on the home page */
+.m6-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem 2rem;
+}
+
+.m6-jobs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.25rem 1.5rem;
+    padding-top: 2.25rem;
+}
+
+.m6-jobs a {
+    display: block;
+}
+
+.m6-jobs img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    padding: 0.75rem;
+    object-fit: contain;
+    border-radius: 12px;
+    background: var(--pink);
+    margin-bottom: 1rem;
+    transition: background-color 180ms;
+}
+
+.m6-jobs a:hover img {
+    background: #FECACA;
+}
+
+.m6-jobs a:hover h3 {
+    color: #B91C1C;
+}
+
+.m6-pink {
+    margin-top: var(--gap);
+    padding-block: var(--gap);
+    background: var(--pink);
+    color: #374151;
+}
+
+.m6-split {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 2.5rem clamp(2rem, 6vw, 6rem);
+}
+
+.m6-split h2 + p {
+    padding-top: 1rem;
+}
+
+.m6-stay {
+    position: sticky;
+    top: 100px;
+    align-self: start;
+}
+
+.m6-rows li {
+    padding-block: 1.5rem;
+    border-top: 1px solid #D1D5DB;
+}
+
+.m6-pink .m6-rows li {
+    border-color: #F3AFAF;
+}
+
+.m6-rows li:first-child {
+    padding-top: 0;
+    border-top: 0;
+}
+
+.m6-rows li:last-child {
+    padding-bottom: 0;
+}
+
+.m6-rows h3 {
+    font-size: 1.4rem;
+    padding-bottom: 0.35rem;
+}
+
+.m6-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+    padding-top: 2.25rem;
+    counter-reset: s;
+}
+
+.m6-steps li::before {
+    counter-increment: s;
+    content: counter(s);
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.m6-steps h3 {
+    padding-bottom: 0.3rem;
+}
+
+.m6-team {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+    padding-top: 2.25rem;
+}
+
+.m6-team img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+    background: var(--pink);
+    margin-bottom: 1rem;
+}
+
+.m6-role {
+    color: #B91C1C;
+    font-weight: 500;
+}
+
+/* Inner pages start with their content, not with a banner. */
+.m6-page {
+    padding-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.m6-products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    padding-top: 2.5rem;
+}
+
+.m6-products li {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    overflow: hidden;
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    scroll-margin-top: 100px;
+}
+
+.m6-products li:target {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px var(--accent);
+}
+
+.m6-products img {
+    width: 100%;
+    height: 100%;
+    padding: 0.75rem;
+    object-fit: contain;
+    background: var(--pink);
+}
+
+.m6-products li > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding: 1.5rem;
+    font-size: 1rem;
+}
+
+.m6-products h2 {
+    font-size: 1.3rem;
+    letter-spacing: -0.01em;
+}
+
+.m6-tags {
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.m6-products .m6-link {
+    margin-top: auto;
+    padding-top: 0.4rem;
+}
+
+.m6-three {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 3rem;
+}
+
+.m6-three h2 {
+    font-size: 1.6rem;
+    padding-bottom: 0.6rem;
+}
+
+.m6-contact {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 2.5rem clamp(2rem, 6vw, 6rem);
+}
+
+.m6-contact .mv-reach {
+    padding-top: 2rem;
+}
+
+.m6-contact .mv-form {
+    color: var(--ink);
+}
+
+/* Call to action and footer are one block. */
+.m6-foot {
+    margin-top: var(--gap);
+    padding-bottom: 6rem;
+    background: var(--ink);
+    color: #D1D5DB;
+    --focus: #fff;
+}
+
+.m6-pink + .m6-foot,
+main:has(> .m6-pink:last-child) + .m6-foot {
+    margin-top: 0;
+}
+
+.m6-call {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem 3rem;
+    padding-top: clamp(3rem, 6vw, 5rem);
+}
+
+.m6-call > div {
+    flex: 1 1 26rem;
+}
+
+.m6-call h2 {
+    color: #fff;
+    padding-bottom: 0.6rem;
+}
+
+.m6-end {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 2fr);
+    gap: 2rem;
+    padding-top: clamp(3rem, 6vw, 4.5rem);
+}
+
+.m6-end nav {
+    grid-column: -2;
+    display: grid;
+    gap: 0.8rem;
+    align-content: start;
+    justify-items: start;
+}
+
+.m6-end nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.m6-end small {
+    grid-column: 1 / -1;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 1000px) {
+    .m6-jobs,
+    .m6-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .m6-products {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 820px) {
+    .m6-menu {
+        display: block;
+    }
+
+    .m6-bar nav {
+        display: none;
+        position: absolute;
+        inset: 100% 0 auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+        padding: 0.5rem 1.25rem 1.5rem;
+        background: #fff;
+        box-shadow: 0 1px 0 var(--rule);
+    }
+
+    .m6-bar nav.is-open {
+        display: flex;
+    }
+
+    .m6-hero,
+    .m6-split,
+    .m6-contact,
+    .m6-three,
+    .m6-end {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .m6-hero > div {
+        padding: 2.5rem 1.25rem;
+    }
+
+    .m6-hero > img {
+        min-height: 0;
+        height: 62vw;
+        margin-left: 1.25rem;
+        width: calc(100% - 1.25rem);
+        border-top-left-radius: 28px;
+    }
+
+    .m6-stay {
+        position: static;
+    }
+}
+
+@media (max-width: 560px) {
+    .m6-jobs {
+        gap: 1.5rem 1rem;
+    }
+
+    .m6-jobs img {
+        height: 120px;
+        padding: 0.4rem;
+        margin-bottom: 0.7rem;
+    }
+
+    .m6-jobs h3 {
+        font-size: 1.05rem;
+    }
+
+    .m6-jobs p {
+        font-size: 1rem;
+    }
+
+    .m6-steps,
+    .m6-team,
+    .m6-products li {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .m6-products img {
+        height: 200px;
+    }
+
+    .m6-team li {
+        display: grid;
+        grid-template-columns: 7rem minmax(0, 1fr);
+        column-gap: 1rem;
+        align-content: start;
+    }
+
+    .m6-team img {
+        grid-row: 1 / span 4;
+        margin: 0;
+    }
+}

@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,400..900&display=swap');
+
+.m3 {
+    --red: #D61F1F;
+    --black: #0B0B0C;
+    --accent: #fff;
+    --on-accent: var(--black);
+    --focus: #fff;
+    position: relative;
+    background: var(--red);
+    color: #fff;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-weight: 500;
+}
+
+.m3 h1,
+.m3 h2,
+.m3 h3 {
+    font-family: 'Big Shoulders', 'Be Vietnam Pro', sans-serif;
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+}
+
+.m3:lang(vi) h1,
+.m3:lang(vi) h2,
+.m3:lang(vi) h3 {
+    line-height: 1.14;
+}
+
+.m3 h2 {
+    font-size: clamp(3.25rem, 10vw, 10rem);
+}
+
+.m3-hero {
+    position: relative;
+    overflow: hidden;
+    min-height: max(100svh, 640px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 2rem;
+    padding: 6rem var(--side) 6rem;
+}
+
+.m3-hero > svg {
+    position: absolute;
+    top: -8%;
+    right: -4%;
+    height: 128%;
+    fill: #BF1515;
+}
+
+.m3-hero h1 {
+    position: relative;
+    max-width: 11ch;
+    font-size: clamp(4.5rem, min(15.5vw, 25svh), 17rem);
+    line-height: 0.9;
+}
+
+.m3:lang(vi) .m3-hero h1 {
+    max-width: 13ch;
+    font-size: clamp(3.8rem, min(13vw, 20svh), 14rem);
+    line-height: 1.08;
+}
+
+.m3-hero > div {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem 4rem;
+}
+
+.m3-hero p {
+    max-width: 52ch;
+    font-size: 1.2rem;
+}
+
+.m3-products {
+    background: var(--black);
+    padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.m3 .m3-products h2 {
+    padding: 0 var(--side) 1.5rem;
+    font: 600 1.35rem/1.4 'Be Vietnam Pro', sans-serif;
+}
+
+.m3-products li h3 {
+    font-size: clamp(2.5rem, 7.6vw, 7.75rem);
+}
+
+.m3-products button {
+    display: block;
+    width: 100%;
+    padding: 0.06em var(--side);
+    transition: background-color 160ms, padding-left 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.m3-products button:hover,
+.m3-products .is-open button {
+    background: var(--red);
+    padding-left: calc(var(--side) + 2.5vw);
+}
+
+.m3-products button:focus-visible {
+    outline-offset: -5px;
+}
+
+.m3-more {
+    display: grid;
+    grid-template-rows: 0fr;
+    background: var(--red);
+    transition: grid-template-rows 380ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.m3-more > div {
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 5fr);
+    gap: 0.5rem 3rem;
+    padding-inline: calc(var(--side) + 2.5vw) var(--side);
+    font-size: 1.2rem;
+}
+
+.m3-more p {
+    max-width: 62ch;
+    padding-block: 0.75rem 2rem;
+}
+
+.m3-more p:first-child {
+    font-weight: 700;
+}
+
+.is-open .m3-more {
+    grid-template-rows: 1fr;
+}
+
+.m3-data,
+.m3-steps,
+.m3-team,
+.m3-contact {
+    padding: clamp(4rem, 9vw, 8rem) var(--side);
+}
+
+.m3-data h2 {
+    font-size: clamp(4rem, 17vw, 19rem);
+    line-height: 0.92;
+}
+
+.m3-data ul,
+.m3-steps ol {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem clamp(1.5rem, 4vw, 4rem);
+    padding-top: 3rem;
+}
+
+.m3-data h3,
+.m3-steps h3 {
+    font-size: 2.4rem;
+    padding-bottom: 0.75rem;
+}
+
+.m3-steps {
+    background: #fff;
+    color: var(--black);
+}
+
+.m3-steps ol {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    counter-reset: s;
+}
+
+.m3-steps li::before {
+    counter-increment: s;
+    content: counter(s);
+    display: block;
+    font: 900 clamp(7rem, 16vw, 16rem) / 0.86 'Big Shoulders', sans-serif;
+    color: var(--red);
+    padding-bottom: 1rem;
+}
+
+.m3-team {
+    background: var(--black);
+}
+
+.m3-team ul {
+    padding-top: 2.5rem;
+}
+
+.m3-team li {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 4fr);
+    align-items: center;
+    gap: 0.25rem 2rem;
+    padding-block: 1.25rem;
+    border-top: 3px solid #fff;
+}
+
+.m3-team h3 {
+    font-size: clamp(2.4rem, 5vw, 5rem);
+}
+
+.m3-contact {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 3rem clamp(2rem, 6vw, 6rem);
+}
+
+.m3-contact h2 {
+    grid-column: 1 / -1;
+}
+
+.m3-contact > div > p {
+    padding-bottom: 2rem;
+}
+
+.m3 .mv-field input,
+.m3 .mv-field textarea {
+    border-width: 3px;
+}
+
+@media (max-width: 860px) {
+    .m3-hero h1,
+    .m3:lang(vi) .m3-hero h1 {
+        font-size: clamp(3.6rem, 19vw, 8rem);
+    }
+
+    .m3-data ul,
+    .m3-steps ol,
+    .m3-contact,
+    .m3-team li,
+    .m3-more > div {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .m3-more p:first-child {
+        padding-bottom: 0;
+    }
+}

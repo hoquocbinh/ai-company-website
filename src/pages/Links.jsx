@@ -5,6 +5,18 @@ import './Logos.css';
 // Add a route here whenever a page is not linked from the menu.
 const groups = [
     {
+        name: 'Phiên bản 2 (bản nháp)',
+        links: [
+            { path: '/v2', name: 'Chọn phiên bản', desc: 'Xem sáu thiết kế cạnh nhau.' },
+            { path: '/v2/1', name: '1. Obelisk', desc: 'Khối kính đen trong ánh đỏ.' },
+            { path: '/v2/2', name: '2. Đá', desc: 'Logo khắc vào khối đá.' },
+            { path: '/v2/3', name: '3. Đỏ', desc: 'Một màu, chữ rất lớn.' },
+            { path: '/v2/4', name: '4. Giao diện', desc: 'Hội thoại mẫu của từng sản phẩm.' },
+            { path: '/v2/5', name: '5. Cột', desc: 'Rừng cột trắng, một cột đỏ.' },
+            { path: '/v2/6', name: '6. Trang hiện tại, chỉnh lại', desc: 'Giữ phong cách hiện nay, bố cục mới, bốn trang.' },
+        ],
+    },
+    {
         name: 'Trang nội bộ',
         links: [
             { path: '/logos', name: 'Logo', desc: 'Các mẫu logo, tải SVG, PNG và ZIP.' },

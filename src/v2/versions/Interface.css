@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap');
+
+.m4 {
+    --ink: #0F1115;
+    --round: 999px;
+    --big: clamp(24px, 3vw, 44px);
+    position: relative;
+    background: #fff;
+    color: var(--ink);
+    font-family: 'Manrope', 'Be Vietnam Pro', sans-serif;
+    font-weight: 500;
+}
+
+.m4 h1,
+.m4 h2 {
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.12;
+}
+
+.m4 h2 {
+    font-size: clamp(2.2rem, 4.8vw, 4.25rem);
+}
+
+.m4 h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.m4-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+    align-items: end;
+    gap: 1.75rem 4rem;
+    padding: 8rem var(--side) 2.75rem;
+}
+
+.m4-hero h1 {
+    max-width: 14ch;
+    font-size: clamp(2.7rem, 6vw, 5.75rem);
+    line-height: 1.08;
+}
+
+.m4-hero p {
+    padding-bottom: 1.5rem;
+    font-size: 1.15rem;
+}
+
+/* One large object: product list, conversation and explanation. */
+.m4-app {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 6fr) minmax(0, 4fr);
+    min-height: 600px;
+    margin-inline: calc(var(--side) / 2);
+    padding: 12px;
+    border-radius: var(--big);
+    background: var(--ink);
+    color: #fff;
+}
+
+.m4-tabs {
+    display: grid;
+    align-content: center;
+    gap: 2px;
+    padding: 1rem;
+}
+
+.m4-tabs button {
+    min-height: 52px;
+    padding: 0.5rem 1.1rem;
+    border-radius: 16px;
+    color: #C4C7D0;
+    font-weight: 600;
+    line-height: 1.3;
+    transition: background-color 160ms, color 160ms;
+}
+
+.m4-tabs button:hover {
+    color: #fff;
+    background: #1E2128;
+}
+
+.m4-tabs button[aria-pressed='true'] {
+    background: var(--accent);
+    color: #fff;
+}
+
+.m4-tabs button:focus-visible {
+    outline-color: #fff;
+}
+
+.m4-screen {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.25rem, 3vw, 2.75rem);
+    border-radius: calc(var(--big) - 12px);
+    background: #F1F2F5;
+    color: var(--ink);
+}
+
+.m4-chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    font-size: clamp(1.15rem, 1.7vw, 1.5rem);
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+}
+
+.m4-chat p {
+    max-width: 88%;
+    padding: 1.1rem 1.5rem;
+    border-radius: 28px;
+    animation: m4-say 420ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+.m4-ask {
+    align-self: flex-end;
+    background: var(--ink);
+    color: #fff;
+    border-bottom-right-radius: 6px !important;
+}
+
+.m4-answer {
+    align-self: flex-start;
+    background: #fff;
+    border-bottom-left-radius: 6px !important;
+    animation-delay: 380ms !important;
+}
+
+@keyframes m4-say {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+}
+
+.m4-screen small {
+    font-size: 0.95rem;
+    color: #50545F;
+}
+
+.m4-about {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem clamp(1.25rem, 2.4vw, 2.25rem) 2rem;
+}
+
+.m4-about img {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    max-height: 270px;
+    object-fit: contain;
+    margin-block: auto;
+    animation: m4-say 420ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+.m4-about h2 {
+    font-size: 1.75rem;
+    padding-block: 1rem 0.5rem;
+}
+
+.m4-about p {
+    color: #C4C7D0;
+}
+
+.m4-data,
+.m4-steps,
+.m4-team {
+    padding: var(--gap) var(--side) 0;
+}
+
+/* Sheets that stack on top of each other while scrolling. */
+.m4-data ul {
+    display: grid;
+    gap: 1rem;
+    padding-top: 3rem;
+}
+
+.m4-data li {
+    position: sticky;
+    top: 2rem;
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    align-items: end;
+    gap: 1rem 3rem;
+    min-height: 380px;
+    padding: clamp(1.75rem, 4vw, 3.5rem);
+    border-radius: var(--big);
+    background: #ECEEF2;
+}
+
+.m4-data li:nth-child(2) {
+    background: var(--ink);
+    color: #fff;
+}
+
+.m4-data li:nth-child(3) {
+    background: var(--accent);
+    color: #fff;
+}
+
+.m4-data h3 {
+    font-size: clamp(2.2rem, 5.4vw, 5rem);
+    letter-spacing: -0.045em;
+    line-height: 1.1;
+}
+
+.m4-data li p {
+    font-size: 1.2rem;
+}
+
+.m4-steps {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 3rem clamp(2rem, 6vw, 6rem);
+}
+
+.m4-steps h2 {
+    position: sticky;
+    top: 2rem;
+    align-self: start;
+}
+
+.m4-steps ol {
+    counter-reset: s;
+}
+
+.m4-steps li {
+    counter-increment: s;
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    padding-bottom: 2.5rem;
+}
+
+.m4-steps li::before {
+    content: counter(s);
+    grid-row: 1 / span 2;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--accent);
+}
+
+.m4-steps h3 {
+    font-size: 1.75rem;
+}
+
+.m4-team ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 1.25rem;
+    padding-top: 3rem;
+}
+
+.m4-team img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: top;
+    border-radius: var(--big);
+    background: #ECEEF2;
+    margin-bottom: 1.25rem;
+}
+
+.m4-contact {
+    --field: #fff;
+    --line: #858A96;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 3rem clamp(2rem, 6vw, 6rem);
+    margin: var(--gap) calc(var(--side) / 2) 0;
+    padding: clamp(1.75rem, 5vw, 5rem);
+    border-radius: var(--big);
+    background: #ECEEF2;
+}
+
+.m4-contact h2 + p {
+    padding-block: 1.25rem 2rem;
+}
+
+@media (max-width: 1100px) {
+    .m4-app {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .m4-tabs {
+        display: flex;
+        overflow-x: auto;
+        padding: 0.5rem 0.25rem 1rem;
+    }
+
+    .m4-tabs button {
+        flex: none;
+        min-height: 48px;
+    }
+
+    .m4-screen {
+        min-height: 430px;
+    }
+
+    .m4-about img {
+        height: 230px;
+        flex: none;
+    }
+}
+
+@media (max-width: 860px) {
+    .m4-hero,
+    .m4-data li,
+    .m4-steps,
+    .m4-team ul,
+    .m4-contact {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .m4-hero {
+        padding-top: 6.5rem;
+    }
+
+    .m4-steps h2 {
+        position: static;
+    }
+
+    .m4-chat p {
+        max-width: 94%;
+    }
+}

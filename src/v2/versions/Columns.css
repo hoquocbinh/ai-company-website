@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..800&display=swap');
+
+.m5 {
+    --line: #7B818D;
+    --field: #fff;
+    position: relative;
+    background: #F3F4F6;
+    color: #14161A;
+    font-family: 'Hanken Grotesk', 'Be Vietnam Pro', sans-serif;
+}
+
+.m5 h1,
+.m5 h2 {
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+}
+
+.m5 h2 {
+    font-size: clamp(2.3rem, 5vw, 4.5rem);
+}
+
+.m5 h3 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+.m5-hero {
+    position: relative;
+    min-height: max(100svh, 680px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.75rem;
+    padding: 6rem var(--side);
+}
+
+.m5-hero > :not(canvas) {
+    position: relative;
+}
+
+.m5-hero canvas {
+    mask-image: linear-gradient(to right, transparent 26%, #000 58%), linear-gradient(to top, transparent, #000 18%);
+    mask-composite: intersect;
+}
+
+.m5-hero h1 {
+    max-width: 9ch;
+    font-size: clamp(2.9rem, 6.6vw, 6.5rem);
+    line-height: 1.04;
+}
+
+.m5-hero p {
+    max-width: 36ch;
+    font-size: 1.25rem;
+}
+
+.m5-products,
+.m5-data,
+.m5-steps,
+.m5-team {
+    padding: var(--gap) var(--side) 0;
+}
+
+/* Products stand like the columns above: same width, different heights. */
+.m5-products ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    padding-top: 6rem;
+}
+
+.m5-products li {
+    padding: 1.5rem 1.5rem 2rem;
+    background: linear-gradient(#fff, #E6E8EC);
+    transition: transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.m5-products li:nth-child(4n + 2) {
+    margin-top: -3.5rem;
+    margin-bottom: 3.5rem;
+}
+
+.m5-products li:nth-child(4n + 3) {
+    margin-top: 2rem;
+    margin-bottom: -2rem;
+}
+
+.m5-products li:nth-child(4n + 4) {
+    margin-top: -1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.m5-products li:hover {
+    transform: translateY(-14px);
+}
+
+.m5-products img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    margin-bottom: 1.25rem;
+}
+
+.m5-products h3 {
+    padding-bottom: 0.5rem;
+}
+
+.m5-data {
+    margin-top: var(--gap);
+    padding-bottom: var(--gap);
+    background: linear-gradient(100deg, #DE2A2A 55%, #A31515 55%);
+    color: #fff;
+    display: grid;
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+    align-items: center;
+    --focus: #fff;
+}
+
+.m5-data h2 {
+    max-width: 10ch;
+    font-size: clamp(3rem, 8.4vw, 8.5rem);
+    line-height: 1.02;
+}
+
+.m5-data ul {
+    display: grid;
+    gap: 2.5rem;
+    padding-left: clamp(0rem, 5vw, 5rem);
+}
+
+.m5-data h3 {
+    font-size: 1.9rem;
+    padding-bottom: 0.4rem;
+}
+
+/* Each step stands higher than the one before. */
+.m5-steps ol {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    counter-reset: s;
+    padding-top: 2rem;
+}
+
+.m5-steps li {
+    counter-increment: s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: calc(230px + var(--up, 0) * 75px);
+    padding: 1.5rem;
+    background: linear-gradient(#fff, #DDE0E5);
+}
+
+.m5-steps li:nth-child(2) {
+    --up: 1;
+    background: linear-gradient(#fff, #D0D4DB);
+}
+
+.m5-steps li:nth-child(3) {
+    --up: 2;
+    background: linear-gradient(#fff, #C3C8D1);
+}
+
+.m5-steps li:nth-child(4) {
+    --up: 3;
+    background: linear-gradient(#DE2A2A, #A31515);
+    color: #fff;
+}
+
+.m5-steps li::before {
+    content: counter(s);
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.m5-team ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem 10px;
+    padding-top: 3rem;
+}
+
+.m5-team img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: top;
+    margin-bottom: 1.25rem;
+}
+
+.m5-contact {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 3rem clamp(2rem, 7vw, 7rem);
+    padding: var(--gap) var(--side);
+}
+
+.m5-contact h2 + p {
+    padding-block: 1.25rem 2rem;
+}
+
+@media (max-width: 1000px) {
+    .m5-products ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding-top: 3rem;
+    }
+
+    .m5-products li:nth-child(n) {
+        margin-block: 0;
+    }
+}
+
+@media (max-width: 860px) {
+    .m5-hero {
+        justify-content: flex-start;
+        padding-bottom: 60svh;
+    }
+
+    .m5-hero h1 {
+        max-width: none;
+    }
+
+    .m5-hero canvas {
+        mask-image: linear-gradient(to bottom, transparent 38%, #000 62%);
+    }
+
+    .m5-data {
+        background: #C81E1E;
+        gap: 3rem;
+    }
+
+    .m5-data,
+    .m5-steps ol,
+    .m5-team ul,
+    .m5-contact {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .m5-data ul {
+        padding-left: 0;
+    }
+
+    .m5-steps li {
+        min-height: 0;
+    }
+}
+
+@media (max-width: 560px) {
+    .m5-products ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Keeps the menu readable over the columns. */
+.m5 .mv-bar {
+    background: linear-gradient(#F3F4F6 35%, rgba(243, 244, 246, 0));
+}

@@ -1,0 +1,161 @@
+{
+    "v2": {
+        "title": "AI that works inside your business",
+        "example": "Example",
+        "exampleNote": "Sample conversation, for illustration.",
+        "choose": {
+            "title": "Six versions to choose from",
+            "intro": "Six designs. Open one, then switch with the bar at the bottom.",
+            "open": "Open",
+            "all": "All",
+            "bar": "Design version",
+            "names": [
+                "Obelisk",
+                "Stone",
+                "Red",
+                "Interface",
+                "Columns",
+                "Current site, improved"
+            ],
+            "notes": [
+                "Black, cinematic. A slab of black glass turns in red light.",
+                "The logo is carved into one block of stone. The light follows the pointer.",
+                "One colour and huge type. No pictures at all.",
+                "White and clean. Shows what each product says to a customer.",
+                "Bright and architectural. A field of white columns with one red.",
+                "Same look as today, with a better layout. Four pages."
+            ]
+        },
+        "nav": {
+            "products": "Products",
+            "data": "Your data",
+            "team": "Team",
+            "contact": "Contact"
+        },
+        "qa": {
+            "chatbot": [
+                "My mother has diabetes. Which fruit should she limit?",
+                "Very sweet fruit such as durian, longan and ripe mango. Small portions of guava or apple are usually easier on blood sugar. Her doctor can set the exact amounts."
+            ],
+            "retail": [
+                "I need running shoes for wide feet.",
+                "Two models come in a wide fit. The first is lighter, the second has more cushioning. How far do you usually run?"
+            ],
+            "insurance": [
+                "Check the claim I just uploaded.",
+                "The hospital invoice matches the policy terms. The signature on page 3 differs from the one on file. I marked it for your assessor."
+            ],
+            "support": [
+                "Can I move my appointment to Friday?",
+                "Friday has two free slots: 9:30 and 14:00. Which one suits you?"
+            ],
+            "securities": [
+                "Compare these two bank stocks for me.",
+                "Here are their earnings, debt and price history side by side. The forecast is an estimate, so use it as one input to your own decision."
+            ],
+            "education": [
+                "Why is my answer to question 4 wrong?",
+                "Your method is right, but look at the sign in the second line. What happens when you move −3 to the other side?"
+            ],
+            "robot": [
+                "What time does the spa open?",
+                "The spa opens at 9:00. Would you like me to show you the treatments, or the way there?"
+            ],
+            "government": [
+                "I want to open a small restaurant. What do I need?",
+                "Start with business registration, then the food safety certificate. I can list the papers for each and the office that handles them."
+            ]
+        },
+        "intro": "We build AI that answers customers, checks documents and reads data, then connect it to the systems you already use.",
+        "cta": "Talk to us",
+        "pick": "What do you need done?",
+        "jobs": {
+            "chatbot": "Answer health and admissions questions",
+            "retail": "Help shoppers choose",
+            "insurance": "Check insurance claims",
+            "support": "Book and confirm appointments",
+            "securities": "Compare and forecast stocks",
+            "education": "Tutor students, grade work",
+            "robot": "Greet hotel and spa guests",
+            "government": "Guide people to public services"
+        },
+        "own": {
+            "title": "Your data stays with you",
+            "intro": "Many AI tools send your data to someone else’s servers. We can set yours up to run inside your own.",
+            "items": [
+                [
+                    "Runs on your servers",
+                    "We can install the model inside your own network, so requests do not go to an outside AI service."
+                ],
+                [
+                    "Private by default",
+                    "Customer records, contracts and medical papers stay in your systems. You decide who has access."
+                ],
+                [
+                    "Retrained as you change",
+                    "When your products, policies or customers change, we retrain the model on your new data."
+                ]
+            ]
+        },
+        "steps": {
+            "title": "How a project runs",
+            "items": [
+                [
+                    "Check the data",
+                    "We take one concrete problem and check whether your data can support a solution."
+                ],
+                [
+                    "Test a small version",
+                    "Your team tries a prototype on real work before you commit to more."
+                ],
+                [
+                    "Build and connect",
+                    "We train the full model and connect it to the software you use today."
+                ],
+                [
+                    "Watch and retrain",
+                    "After launch we monitor the results and retrain when they slip."
+                ]
+            ]
+        },
+        "teamTitle": "The people you will work with",
+        "contact": {
+            "title": "Tell us about the task",
+            "intro": "Write in Vietnamese or English. We reply within 24 hours.",
+            "name": "Your name",
+            "email": "Email",
+            "subject": "Subject",
+            "message": "What do you need help with?",
+            "send": "Send message",
+            "sending": "Sending…",
+            "sent": "Message sent. We will reply within 24 hours.",
+            "failed": "The message was not sent. Check your connection and try again, or email us at {{email}}.",
+            "required": "Please fill in this field.",
+            "badEmail": "Enter an email address like name@company.com.",
+            "short": "Please write at least 10 characters.",
+            "direct": "Or reach us directly",
+            "address": "Address",
+            "phone": "Phone",
+            "hours": "Opening hours",
+            "weekdays": "Monday to Friday: 9:00 to 18:00",
+            "saturday": "Saturday: 10:00 to 16:00"
+        },
+        "lang": "Language",
+        "current": "Current site",
+        "six": {
+            "home": "Home",
+            "menu": "Menu",
+            "close": "Close",
+            "products": "What our AI can do",
+            "allProducts": "See all products",
+            "ask": "Ask about this product",
+            "subject": "About: {{product}}",
+            "goodFor": "Benefit",
+            "productsIntro": "Eight products, each built around one kind of work. All of them can be adapted to your data and your process.",
+            "teamMore": "More about us",
+            "contact": "Contact us",
+            "services": "Our services",
+            "about": "About us"
+        }
+    }
+}

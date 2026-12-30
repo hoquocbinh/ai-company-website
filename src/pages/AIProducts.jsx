@@ -1,22 +1,11 @@
 import { Container, Row, Col } from 'react-bootstrap';
 import { useTranslation } from 'react-i18next';
 import Hero from '../components/Hero';
+import { productsData } from '../data/productsData';
 import './AIProducts.css';
 
 const AIProducts = () => {
     const { t } = useTranslation();
-
-    // Text for each product lives in the locales under data.ai_products.<id>
-    const products = [
-        { id: 'chatbot', image: '/assets/products/chatbot.svg' },
-        { id: 'retail', image: '/assets/products/retail.svg' },
-        { id: 'insurance', image: '/assets/products/insurance.svg' },
-        { id: 'support', image: '/assets/products/support.svg' },
-        { id: 'securities', image: '/assets/products/securities.svg' },
-        { id: 'education', image: '/assets/products/education.svg' },
-        { id: 'robot', image: '/assets/products/robot.svg' },
-        { id: 'government', image: '/assets/products/government.svg' }
-    ];
 
     return (
         <div className="resources-page">
@@ -30,7 +19,7 @@ const AIProducts = () => {
             <section className="projects-section section-padding" style={{ padding: '80px 0' }}>
                 <Container>
                     <Row>
-                        {products.map((product) => {
+                        {productsData.map((product) => {
                             // Retrieve translated data for the product
                             const productData = t(`data.ai_products.${product.id}`, { returnObjects: true });
                             const tags = Array.isArray(productData.tags) ? productData.tags : [];

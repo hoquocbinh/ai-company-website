@@ -1,0 +1,337 @@
+/* Neutral base for the five versions. Each one sets its own look on top. */
+.mv {
+    --side: clamp(1.25rem, 4vw, 4rem);
+    --gap: clamp(5rem, 11vw, 10rem);
+    --accent: #DC2626;
+    --field: transparent;
+    --line: currentColor;
+    --round: 0;
+    --on-accent: #fff;
+    overflow-x: clip;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+}
+
+:where(.mv) h1,
+:where(.mv) h2,
+:where(.mv) h3 {
+    font-family: inherit;
+    color: inherit;
+    margin: 0;
+    text-wrap: balance;
+}
+
+:where(.mv) p {
+    margin: 0;
+    color: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    text-wrap: pretty;
+}
+
+:where(.mv) ul,
+:where(.mv) ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+:where(.mv) a,
+:where(.mv) a:hover {
+    color: inherit;
+}
+
+:where(.mv) button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+    text-align: left;
+}
+
+:where(.mv) canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.mv :focus-visible {
+    outline: 3px solid var(--focus, var(--accent));
+    outline-offset: 3px;
+}
+
+.mv section {
+    scroll-margin-top: 1rem;
+}
+
+.mv-bar {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 2.25rem;
+    padding: 1.25rem var(--side);
+}
+
+.mv-logo {
+    margin-right: auto;
+}
+
+.mv-logo img,
+.mv-foot img {
+    display: block;
+    height: 36px;
+}
+
+.mv-logo-white {
+    filter: brightness(0) invert(1);
+}
+
+.mv-bar nav {
+    display: flex;
+    gap: 2.25rem;
+}
+
+.mv-bar nav a {
+    padding-block: 0.6rem;
+    font-weight: 500;
+}
+
+.mv-bar nav a:hover,
+.mv-reach a:hover,
+.mv-foot a:hover {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+}
+
+.mv-lang button {
+    min-width: 40px;
+    min-height: 44px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.mv-lang button[aria-pressed='true'] {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+}
+
+.mv-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    min-height: 56px;
+    padding: 0.5rem 1.75rem;
+    border-radius: var(--round);
+    background: var(--accent);
+    color: var(--on-accent);
+    font-weight: 600;
+    transition: filter 180ms ease-out;
+}
+
+.mv a.mv-button:hover {
+    color: var(--on-accent);
+}
+
+.mv-button:hover {
+    filter: brightness(1.12);
+}
+
+.v2-arrow {
+    width: 1.5em;
+    flex: none;
+    transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mv-button:hover .v2-arrow {
+    transform: translateX(6px);
+}
+
+.mv-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.mv-form > :not(.mv-field-name, .mv-field-email) {
+    grid-column: 1 / -1;
+}
+
+.mv-form > .mv-button {
+    justify-self: start;
+}
+
+.mv-field label {
+    display: block;
+    padding-bottom: 0.45rem;
+    font-weight: 600;
+}
+
+.mv-field input,
+.mv-field textarea {
+    display: block;
+    width: 100%;
+    min-height: 56px;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: min(var(--round), 14px);
+    background: var(--field);
+    color: inherit;
+    font: inherit;
+}
+
+.mv-field [aria-invalid='true'] {
+    border-width: 3px;
+}
+
+.mv-error,
+.mv-status {
+    padding-top: 0.4rem;
+    font-weight: 600;
+}
+
+.mv-reach {
+    display: grid;
+    gap: 0.8rem;
+    justify-items: start;
+    margin: 0;
+}
+
+.mv-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 2.5rem;
+    padding: 2.5rem var(--side) 7rem;
+}
+
+.mv-foot img {
+    margin-right: auto;
+}
+
+/* Version switcher: only for choosing, remove it with the versions not used. */
+.mv-switch {
+    position: fixed;
+    z-index: 50;
+    left: 50%;
+    bottom: 1rem;
+    transform: translateX(-50%);
+    display: flex;
+    padding: 4px;
+    border-radius: 14px;
+    background: #fff;
+    color: #111827;
+    white-space: nowrap;
+    box-shadow: 0 0 0 1px rgba(17, 24, 39, 0.16), 0 10px 30px rgba(0, 0, 0, 0.28);
+    font: 600 1rem/1 'Be Vietnam Pro', sans-serif;
+}
+
+.mv-switch a {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    height: 44px;
+    padding-inline: 0.75rem;
+    border-radius: 10px;
+    color: #111827;
+}
+
+.mv-switch a:hover {
+    background: #E5E7EB;
+    color: #111827;
+}
+
+.mv-switch a.active {
+    background: #111827;
+    color: #fff;
+}
+
+/* Chooser */
+.mv-choose {
+    min-height: 100vh;
+    padding: clamp(2rem, 5vw, 4rem) var(--side) 4rem;
+    background: #fff;
+    color: #111827;
+}
+
+.mv-choose-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 2rem;
+    padding-bottom: 3rem;
+}
+
+.mv-choose h1 {
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+}
+
+.mv-choose-head p {
+    padding-top: 0.75rem;
+    max-width: 60ch;
+}
+
+.mv-choose ol {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 2.5rem 1.5rem;
+}
+
+.mv-choose li {
+    grid-column: span 2;
+}
+
+.mv-choose li img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 0 0 1px rgba(17, 24, 39, 0.12);
+    transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mv-choose li a:hover img {
+    transform: translateY(-6px);
+}
+
+.mv-choose h2 {
+    padding: 1.1rem 0 0.25rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+@media (max-width: 860px) {
+    .mv-bar nav {
+        display: none;
+    }
+
+    .mv-choose li {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 520px) {
+    .mv-form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mv *,
+    .mv *::before,
+    .mv *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

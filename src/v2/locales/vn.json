@@ -1,0 +1,161 @@
+{
+    "v2": {
+        "title": "AI làm việc ngay trong doanh nghiệp bạn",
+        "example": "Ví dụ",
+        "exampleNote": "Hội thoại mẫu, chỉ để minh họa.",
+        "choose": {
+            "title": "Sáu phiên bản để bạn chọn",
+            "intro": "Sáu thiết kế. Mở một bản rồi chuyển qua lại bằng thanh ở cuối màn hình.",
+            "open": "Mở",
+            "all": "Tất cả",
+            "bar": "Phiên bản thiết kế",
+            "names": [
+                "Obelisk",
+                "Đá",
+                "Đỏ",
+                "Giao diện",
+                "Cột",
+                "Trang hiện tại, chỉnh lại"
+            ],
+            "notes": [
+                "Nền đen, chất điện ảnh. Khối kính đen xoay trong ánh đỏ.",
+                "Logo khắc vào một khối đá. Ánh sáng đi theo con trỏ.",
+                "Một màu và chữ rất lớn. Không dùng hình ảnh.",
+                "Trắng, gọn. Cho thấy từng sản phẩm nói gì với khách hàng.",
+                "Sáng, đậm chất kiến trúc. Rừng cột trắng với một cột đỏ.",
+                "Giữ phong cách hiện nay, sắp xếp lại bố cục. Bốn trang."
+            ]
+        },
+        "nav": {
+            "products": "Sản phẩm",
+            "data": "Dữ liệu",
+            "team": "Đội ngũ",
+            "contact": "Liên hệ"
+        },
+        "qa": {
+            "chatbot": [
+                "Mẹ tôi bị tiểu đường, nên hạn chế trái cây nào?",
+                "Nên hạn chế loại rất ngọt như sầu riêng, nhãn, xoài chín. Ổi hoặc táo với lượng nhỏ thường ít làm tăng đường huyết hơn. Bác sĩ sẽ cho biết lượng phù hợp."
+            ],
+            "retail": [
+                "Tôi cần giày chạy bộ cho bàn chân bè.",
+                "Có hai mẫu form rộng. Mẫu đầu nhẹ hơn, mẫu sau êm hơn. Bạn thường chạy bao xa?"
+            ],
+            "insurance": [
+                "Kiểm tra hồ sơ tôi vừa tải lên.",
+                "Hóa đơn bệnh viện khớp với điều khoản hợp đồng. Chữ ký ở trang 3 khác với chữ ký đã lưu. Tôi đã đánh dấu để thẩm định viên xem lại."
+            ],
+            "support": [
+                "Tôi dời lịch hẹn sang thứ Sáu được không?",
+                "Thứ Sáu còn hai khung giờ: 9:30 và 14:00. Bạn chọn giờ nào?"
+            ],
+            "securities": [
+                "So sánh giúp tôi hai cổ phiếu ngân hàng này.",
+                "Đây là lợi nhuận, nợ và lịch sử giá của hai mã đặt cạnh nhau. Dự báo chỉ là ước tính, bạn nên xem như một nguồn tham khảo."
+            ],
+            "education": [
+                "Vì sao câu 4 của em sai?",
+                "Cách làm của em đúng rồi, nhưng hãy xem lại dấu ở dòng thứ hai. Khi chuyển −3 sang vế kia thì điều gì xảy ra?"
+            ],
+            "robot": [
+                "Spa mở cửa lúc mấy giờ?",
+                "Spa mở cửa lúc 9:00. Bạn muốn xem các liệu trình hay cần chỉ đường đến đó?"
+            ],
+            "government": [
+                "Tôi muốn mở quán ăn nhỏ. Cần những gì?",
+                "Bắt đầu với đăng ký kinh doanh, sau đó là giấy chứng nhận an toàn thực phẩm. Tôi có thể liệt kê giấy tờ và nơi tiếp nhận cho từng bước."
+            ]
+        },
+        "intro": "Chúng tôi xây dựng AI trả lời khách hàng, kiểm tra giấy tờ, đọc số liệu, rồi kết nối với hệ thống bạn đang dùng.",
+        "cta": "Trao đổi với chúng tôi",
+        "pick": "Bạn cần làm việc gì?",
+        "jobs": {
+            "chatbot": "Giải đáp về sức khỏe, tuyển sinh",
+            "retail": "Tư vấn khách mua hàng",
+            "insurance": "Kiểm tra hồ sơ bảo hiểm",
+            "support": "Đặt và xác nhận lịch hẹn",
+            "securities": "So sánh, dự đoán chứng khoán",
+            "education": "Kèm học sinh, chấm bài",
+            "robot": "Đón khách tại khách sạn, spa",
+            "government": "Hướng dẫn dịch vụ công"
+        },
+        "own": {
+            "title": "Dữ liệu của bạn ở lại với bạn",
+            "intro": "Nhiều công cụ AI gửi dữ liệu của bạn đến máy chủ của bên khác. Chúng tôi có thể cài đặt để AI chạy ngay trong hệ thống của bạn.",
+            "items": [
+                [
+                    "Chạy trên máy chủ của bạn",
+                    "Chúng tôi có thể cài mô hình ngay trong mạng nội bộ, nên yêu cầu không phải gửi đến dịch vụ AI bên ngoài."
+                ],
+                [
+                    "Bảo mật từ đầu",
+                    "Thông tin khách hàng, hợp đồng, giấy tờ y tế nằm trong hệ thống của bạn. Bạn quyết định ai được truy cập."
+                ],
+                [
+                    "Huấn luyện lại khi bạn thay đổi",
+                    "Khi sản phẩm, quy định hay khách hàng thay đổi, chúng tôi huấn luyện lại mô hình bằng dữ liệu mới của bạn."
+                ]
+            ]
+        },
+        "steps": {
+            "title": "Một dự án diễn ra thế nào",
+            "items": [
+                [
+                    "Kiểm tra dữ liệu",
+                    "Chúng tôi chọn một vấn đề cụ thể và xem dữ liệu của bạn có đáp ứng được không."
+                ],
+                [
+                    "Thử bản nhỏ",
+                    "Đội ngũ của bạn dùng thử bản mẫu trên công việc thật trước khi quyết định đầu tư thêm."
+                ],
+                [
+                    "Xây dựng và kết nối",
+                    "Chúng tôi huấn luyện mô hình hoàn chỉnh và kết nối với phần mềm bạn đang dùng."
+                ],
+                [
+                    "Theo dõi và huấn luyện lại",
+                    "Sau khi vận hành, chúng tôi theo dõi kết quả và huấn luyện lại khi chất lượng giảm."
+                ]
+            ]
+        },
+        "teamTitle": "Những người sẽ làm việc với bạn",
+        "contact": {
+            "title": "Kể cho chúng tôi về công việc đó",
+            "intro": "Bạn có thể viết bằng tiếng Việt hoặc tiếng Anh. Chúng tôi trả lời trong vòng 24 giờ.",
+            "name": "Họ và tên",
+            "email": "Email",
+            "subject": "Tiêu đề",
+            "message": "Bạn cần hỗ trợ việc gì?",
+            "send": "Gửi tin nhắn",
+            "sending": "Đang gửi…",
+            "sent": "Đã gửi tin nhắn. Chúng tôi sẽ trả lời trong vòng 24 giờ.",
+            "failed": "Chưa gửi được tin nhắn. Hãy kiểm tra kết nối rồi thử lại, hoặc gửi email đến {{email}}.",
+            "required": "Vui lòng điền thông tin này.",
+            "badEmail": "Nhập địa chỉ email, ví dụ ten@congty.com.",
+            "short": "Vui lòng viết ít nhất 10 ký tự.",
+            "direct": "Hoặc liên hệ trực tiếp",
+            "address": "Địa chỉ",
+            "phone": "Điện thoại",
+            "hours": "Giờ làm việc",
+            "weekdays": "Thứ Hai đến thứ Sáu: 9:00 đến 18:00",
+            "saturday": "Thứ Bảy: 10:00 đến 16:00"
+        },
+        "lang": "Ngôn ngữ",
+        "current": "Trang hiện tại",
+        "six": {
+            "home": "Trang chủ",
+            "menu": "Menu",
+            "close": "Đóng",
+            "products": "AI của chúng tôi làm được gì",
+            "allProducts": "Xem tất cả sản phẩm",
+            "ask": "Hỏi về sản phẩm này",
+            "subject": "Hỏi về: {{product}}",
+            "goodFor": "Lợi ích",
+            "productsIntro": "Tám sản phẩm, mỗi sản phẩm dành cho một loại công việc. Tất cả đều có thể điều chỉnh theo dữ liệu và quy trình của bạn.",
+            "teamMore": "Tìm hiểu thêm về chúng tôi",
+            "contact": "Liên hệ",
+            "services": "Dịch vụ của chúng tôi",
+            "about": "Về chúng tôi"
+        }
+    }
+}
