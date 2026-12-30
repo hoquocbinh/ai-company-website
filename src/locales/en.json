@@ -546,5 +546,57 @@
             },
             "courseContent": "Course Content:"
         }
+    },
+    "legal": {
+        "contactTitle": "Contact",
+        "contactText": "Questions about this page? Email us at",
+        "privacy": [
+            {
+                "title": "Information you send us",
+                "text": "When you use the contact form, we receive the name, email address, subject and message you enter. You choose what to write, so please leave out sensitive information such as ID or bank card numbers."
+            },
+            {
+                "title": "How we use it",
+                "text": "We use this information to read your message and reply to you."
+            },
+            {
+                "title": "Where it is stored",
+                "text": "The contact form is sent through Google Forms, so Google stores your message on our behalf and its own privacy policy also applies."
+            },
+            {
+                "title": "Data saved in your browser",
+                "text": "The site saves your language choice in your browser so it is remembered on your next visit. You can remove it by clearing the site data in your browser."
+            },
+            {
+                "title": "Services from other companies",
+                "text": "Fonts are loaded from Google Fonts and some images from Unsplash. When a page loads them, these companies receive technical information such as your IP address."
+            },
+            {
+                "title": "Your choices",
+                "text": "You can email us to ask what information we hold about you, or to have it corrected or deleted."
+            }
+        ],
+        "terms": [
+            {
+                "title": "About these terms",
+                "text": "These terms cover the use of this website. AI projects, products and courses are covered by separate agreements with each customer."
+            },
+            {
+                "title": "Information on this site",
+                "text": "The content introduces our company, products and services. It is general information, not a quote or a binding offer. Details may change."
+            },
+            {
+                "title": "Using the site",
+                "text": "Please do not disrupt the site, try to access it without permission, or use the contact form to send spam or unlawful content."
+            },
+            {
+                "title": "Content and brand",
+                "text": "The fAI name, logo and content on this site belong to fAI or to their respective owners. Please ask us before reusing them."
+            },
+            {
+                "title": "Links and outside services",
+                "text": "Some parts of the site rely on services from other companies, which have their own terms."
+            }
+        ]
     }
 }

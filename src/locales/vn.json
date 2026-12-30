@@ -663,5 +663,57 @@
             },
             "courseContent": "Nội dung khóa học:"
         }
+    },
+    "legal": {
+        "contactTitle": "Liên hệ",
+        "contactText": "Nếu có câu hỏi về nội dung trang này, vui lòng gửi email tới",
+        "privacy": [
+            {
+                "title": "Thông tin bạn gửi cho chúng tôi",
+                "text": "Khi bạn dùng form liên hệ, chúng tôi nhận được họ tên, email, tiêu đề và nội dung bạn nhập. Vui lòng không gửi thông tin nhạy cảm như số giấy tờ tùy thân hoặc số thẻ ngân hàng."
+            },
+            {
+                "title": "Mục đích sử dụng",
+                "text": "Chúng tôi dùng thông tin này để đọc và trả lời tin nhắn của bạn."
+            },
+            {
+                "title": "Nơi lưu trữ",
+                "text": "Form liên hệ được gửi qua Google Forms. Google lưu tin nhắn thay cho chúng tôi, và chính sách quyền riêng tư của Google cũng được áp dụng."
+            },
+            {
+                "title": "Dữ liệu lưu trên trình duyệt",
+                "text": "Website lưu lựa chọn ngôn ngữ trên trình duyệt để ghi nhớ cho lần truy cập sau. Bạn có thể xóa bằng cách xóa dữ liệu của trang web trong trình duyệt."
+            },
+            {
+                "title": "Dịch vụ của bên khác",
+                "text": "Phông chữ được tải từ Google Fonts và một số hình ảnh được tải từ Unsplash. Khi đó, các công ty này nhận được thông tin kỹ thuật như địa chỉ IP của bạn."
+            },
+            {
+                "title": "Quyền của bạn",
+                "text": "Bạn có thể gửi email để hỏi chúng tôi đang giữ thông tin gì về bạn, hoặc yêu cầu chỉnh sửa hay xóa thông tin đó."
+            }
+        ],
+        "terms": [
+            {
+                "title": "Phạm vi áp dụng",
+                "text": "Điều khoản này áp dụng cho việc sử dụng website. Các dự án AI, sản phẩm và khóa học được thực hiện theo thỏa thuận riêng với từng khách hàng."
+            },
+            {
+                "title": "Thông tin trên website",
+                "text": "Nội dung nhằm giới thiệu công ty, sản phẩm và dịch vụ. Đây là thông tin chung, không phải báo giá hay đề nghị ràng buộc, và có thể thay đổi."
+            },
+            {
+                "title": "Khi sử dụng website",
+                "text": "Vui lòng không gây gián đoạn website, không tìm cách truy cập trái phép, và không dùng form liên hệ để gửi thư rác hoặc nội dung vi phạm pháp luật."
+            },
+            {
+                "title": "Nội dung và thương hiệu",
+                "text": "Tên, logo fAI và nội dung trên website thuộc về fAI hoặc chủ sở hữu tương ứng. Vui lòng hỏi chúng tôi trước khi sử dụng lại."
+            },
+            {
+                "title": "Liên kết và dịch vụ bên ngoài",
+                "text": "Một số phần của website sử dụng dịch vụ của công ty khác, và các dịch vụ đó có điều khoản riêng."
+            }
+        ]
     }
 }

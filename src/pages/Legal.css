@@ -1,0 +1,24 @@
+.legal-page {
+    padding: calc(var(--header-height) + 3rem) 0 2rem;
+}
+
+.legal-page .container {
+    max-width: 760px;
+}
+
+.legal-page h1 {
+    margin-bottom: 2.5rem;
+}
+
+.legal-page h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.legal-page section {
+    margin-bottom: 2rem;
+}
+
+.legal-page a {
+    overflow-wrap: anywhere;
+}

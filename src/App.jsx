@@ -14,6 +14,7 @@ import Contact from './pages/Contact';
 import Logos from './pages/Logos';
 import Links from './pages/Links';
 import ImageStyles from './pages/ImageStyles';
+import Legal from './pages/Legal';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './index.css';
 
@@ -67,6 +68,8 @@ function App() {
           <Route path="/ai-projects" element={<Navigate to="/ai-products" replace />} />
           <Route path="/courses" element={<Courses />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy" element={<Legal page="privacy" />} />
+          <Route path="/terms" element={<Legal page="terms" />} />
           <Route path="/links" element={<Links />} />
           <Route path="/logos" element={<Logos />} />
           <Route path="/image-styles" element={<ImageStyles />} />
